@@ -1,1 +1,122 @@
-# Adrian-Marshall-Ravenscroft
+# Adrian Marshall Ravenscroft
+
+**Independent Technical Research & Engineering Portfolio**
+
+Cybersecurity · Intelligence Systems · Advanced Hardware · Aerospace & Defense · Frontier Technology · Decentralized Systems
+
+> Understand the system. Build from first principles. Engineer for resilience. Demonstrate with evidence.
+
+## Research direction
+
+I am developing an interdisciplinary engineering portfolio at the intersection of cybersecurity, intelligence technology, electrical and electronic systems, advanced computing, aerospace, and defense-system assurance.
+
+Building on a foundation in electrical and electronic technology, I am extending my studies into low-level software, programmable hardware, secure cyber-physical systems, analytical infrastructure, and emerging technologies. My long-term objective is to contribute to the research and development of trustworthy, high-performance systems operating under demanding technical and environmental constraints.
+
+I am particularly interested in problems where observability is limited, resources are constrained, information is uncertain, and failure carries significant consequences. My approach emphasizes first-principles reasoning, systems-level understanding, experimental validation, and technical independence.
+
+This repository serves as the index to my evolving research interests, engineering development, experiments, and future technical publications. The disciplines below describe a research and learning agenda, not a claim of established professional expertise.
+
+## Core research domains
+
+| Domain | Research and development interests |
+| --- | --- |
+| **Cybersecurity & Security Engineering** | Systems security, secure architecture, vulnerability research in authorized environments, threat modeling, application and API security, detection engineering, incident response, cyber resilience. |
+| **Cyber Threat Intelligence & Analytical Systems** | CTI, OSINT, intelligence requirements, source evaluation, adversary-behavior analysis, knowledge graphs, entity resolution, multi-source data correlation, structured analytical methods. |
+| **Reverse Engineering & Malware Analysis** | Binary analysis, assembly, operating-system internals, firmware inspection, memory forensics, isolated malware analysis, behavioral detection, YARA and Sigma. |
+| **FPGA, ASIC & Computer Architecture** | Verilog, SystemVerilog, VHDL, RTL design, functional verification, digital signal processing, reconfigurable computing, hardware acceleration, hardware/software co-design. |
+| **Embedded Systems & Hardware Security** | Microcontrollers, RTOS, embedded Linux, device identity, secure boot, firmware integrity, hardware roots of trust, trusted interfaces, fault tolerance. |
+| **Aerospace & Space Systems** | Avionics assurance, satellite and spacecraft computing, telemetry, space communications, ground-segment security, radiation-tolerant computing, fault detection and recovery. |
+| **Defense Technology & Mission-System Assurance** | Defense electronics, C4ISR architecture studies, secure interoperability, safety-critical subsystem isolation, mission-system resilience, independent safeguards, verification and validation. |
+| **Robotics & Autonomous Systems** | Non-weaponized UAS, autonomous-system safety, sensor fusion, navigation integrity, secure telemetry, simulation, human oversight, hardware-in-the-loop verification. |
+| **RF, Communications & Electronic Systems** | Software-defined radio, digital communications, spectrum analysis, RF sensing, digital signal processing, electromagnetic compatibility, communication resilience. |
+| **Human Augmentation & Wearable Systems** | Human-machine interfaces, wearable computing, biosignal processing, non-invasive neurotechnology, assistive exoskeletons, human factors, safety and privacy. |
+| **AI, Data & High-Performance Computing** | Machine learning, trustworthy AI, analytical pipelines, graph computing, numerical methods, parallel architectures, performance profiling, low-latency systems. |
+| **Blockchain, Cryptography & Digital Assets** | Distributed systems, consensus, smart-contract security, cryptographic protocols, zero-knowledge proofs, on-chain analytics, digital-asset infrastructure, quantitative computing. |
+
+## Frontier Science & Advanced Technology R&D
+
+Beyond conventional software and hardware engineering, I am interested in the intersection of emerging scientific disciplines and next-generation computing architectures. The following are exploratory research directions, with an emphasis on feasibility, measurable results and responsible development.
+
+| Research frontier | Areas of exploration |
+| --- | --- |
+| **Next-generation computing** | RISC-V, heterogeneous SoCs, chiplet architectures, neuromorphic computing, photonic computing, memory-centric architectures. |
+| **Advanced trust architectures** | Post-quantum cryptography, confidential computing, physically unclonable functions, hardware-backed attestation, formal verification. |
+| **Intelligence engineering** | Knowledge representation, graph-based analysis, temporal reasoning, multimodal data fusion, uncertainty quantification, explainable decision-support systems. |
+| **Space and extreme-environment systems** | Radiation effects on electronics, resilient onboard computing, delay-tolerant networking, satellite cybersecurity, autonomous fault management. |
+| **Advanced sensing and edge intelligence** | FPGA-based signal processing, edge AI, event-based sensors, distributed sensing, sensor-data provenance, low-power inference. |
+| **Quantum and advanced physics** | Quantum information fundamentals, quantum sensing, precision measurement, semiconductor physics, advanced materials and their computing applications. |
+| **Human-machine integration** | Human-centered wearable architectures, non-invasive neural interfaces, physiological sensing, augmented reality, ergonomic and ethical design. |
+| **Critical infrastructure and field systems** | Cyber-physical resilience, industrial control security, offline-first diagnostics, dependable power-constrained systems, recovery-oriented engineering. |
+
+## Technical development stack
+
+These technologies represent my current study and intended implementation toolchains; proficiency varies by discipline.
+
+| Engineering layer | Languages, tools and methods |
+| --- | --- |
+| Systems programming | Python, C, C++, Rust, Bash, assembly fundamentals |
+| Digital hardware | Verilog, SystemVerilog, VHDL, RTL simulation, synthesis, timing analysis |
+| Embedded & electronics | Embedded Linux, RTOS, GDB, SPI, I2C, UART, JTAG, SWD, laboratory instrumentation |
+| Security research | Isolated labs, packet analysis, static and dynamic analysis, forensics, YARA, Sigma |
+| Intelligence & data | SQL, JSON, HTTP APIs, relational and graph modeling, statistical analysis, data provenance |
+| Infrastructure | Linux, Git, GitHub, virtualization, containers, automated testing, observability |
+| Mathematics & computation | Linear algebra, probability, statistics, numerical analysis, algorithms, optimization, DSP |
+
+## Research portfolio
+
+### Development roadmap
+
+| Research track | Intended public deliverables |
+| --- | --- |
+| Threat Intelligence Engineering | Structured CTI/SQL laboratory, data schemas, analytical queries, provenance assessments, reproducible case studies. |
+| Security Research & Detection | Authorized laboratory assessments, defensive tools, controlled analysis reports and validated detection rules. |
+| FPGA & Digital Systems | RTL modules, self-checking testbenches, simulation waveforms, synthesis and timing reports. |
+| Embedded & Firmware Assurance | Device threat models, integrity tests, interface studies and documented failure analysis. |
+| Aerospace, Space & Critical Systems | Non-weaponized simulations, resilience experiments, safety requirements and verification matrices. |
+| RF, Edge & Field Computing | Signal-processing experiments, portable diagnostic prototypes, sensor tests and recovery procedures. |
+| Blockchain & Quantitative Engineering | Local test-network studies, smart-contract assurance, cryptographic experiments and reproducible performance benchmarks. |
+| Frontier Technology | Literature reviews, feasibility studies, experimental prototypes and documented trade-offs. |
+
+The CTI-SQL laboratory is an initial development direction described in my research plan. Repository links, implementation status, test results and measured performance will be added as work becomes available. No planned project is represented as a completed or validated system.
+
+## Engineering methodology
+
+My objective is to develop systems that can be understood, inspected, tested and independently reproduced.
+
+**First principles → Requirements → Architecture → Implementation → Verification → Measurement → Research documentation**
+
+Each substantive project should establish:
+
+- **Scope and constraints:** problem definition, assumptions, security boundaries and acceptance criteria.
+- **Architecture:** component relationships, trust boundaries, interfaces, dependencies and design alternatives.
+- **Implementation:** inspectable source code, configuration and reproducible build instructions.
+- **Verification:** functional tests, negative scenarios, failure modes, recovery behavior and safety checks.
+- **Measurement:** performance, reliability and resource utilization under documented conditions.
+- **Evidence:** results, limitations, residual risks and unresolved research questions.
+
+I distinguish exploratory studies, prototypes, validated experiments and production-ready implementations. The purpose of this portfolio is to demonstrate progress through engineering evidence rather than titles or unsupported claims.
+
+## Technical reference framework
+
+Selected public resources guiding my research and engineering study:
+
+- [NIST SP 800-160 — Systems Security Engineering](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final)
+- [NIST SP 800-160 Vol. 2 — Cyber-Resilient Systems](https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final)
+- [NIST SP 800-218 — Secure Software Development Framework](https://csrc.nist.gov/pubs/sp/800/218/final)
+- [NIST SP 800-82 — Operational Technology Security](https://csrc.nist.gov/pubs/sp/800/82/r3/final)
+- [MITRE ATT&CK](https://attack.mitre.org/) · [MITRE EMB3D](https://emb3d.mitre.org/)
+- [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/)
+
+These references are study resources, not claims of certification or formal compliance.
+
+## Research conduct & professional direction
+
+My public security research is limited to owned systems, explicitly authorized assessments and controlled laboratory environments. Malware studies prioritize isolation and defensive analysis. Aerospace, defense, autonomous-system and human-augmentation experiments prioritize safety, lawful research, privacy, human oversight and non-weaponized test platforms.
+
+My long-term interests include advanced engineering R&D, national security technology, intelligence systems, cyber defense, aerospace and space computing, trusted electronics and high-reliability infrastructure. I make no claim of military or intelligence service, security clearance, access to restricted systems, or institutional affiliation.
+
+---
+
+**RAVENSCROFTZERO** · Independent study, engineering development & research documentation
+
+[GitHub](https://github.com/ravenscroftzero)
