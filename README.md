@@ -8,6 +8,7 @@
 
 <p align="center">
   Cybersecurity &nbsp;·&nbsp; Intelligence Systems &nbsp;·&nbsp; Aerospace &amp; Defense<br>
+  Malware Research &nbsp;·&nbsp; Reverse Engineering &nbsp;·&nbsp; Cyber Resilience<br>
   Quantum Computing &nbsp;·&nbsp; Advanced Hardware &nbsp;·&nbsp; Human-Machine Systems<br>
   Decentralized Systems &nbsp;·&nbsp; Frontier Technology R&amp;D
 </p>
@@ -21,6 +22,7 @@
 <p align="center">
   <a href="#research-direction">Research Direction</a> &nbsp;|&nbsp;
   <a href="#core-research-domains">Core Domains</a> &nbsp;|&nbsp;
+  <a href="#malware-analysis--controlled-research-development">Malware Research</a> &nbsp;|&nbsp;
   <a href="#quantum-computing--quantum-engineering">Quantum Engineering</a> &nbsp;|&nbsp;
   <a href="#frontier-science--advanced-technology-rd">Frontier R&amp;D</a> &nbsp;|&nbsp;
   <a href="#research-portfolio">Portfolio</a>
@@ -42,7 +44,7 @@ This repository serves as the index to my evolving research interests, engineeri
 | --- | --- |
 | **Cybersecurity & Security Engineering** | Systems security, secure architecture, vulnerability research in authorized environments, threat modeling, application and API security, detection engineering, incident response, cyber resilience. |
 | **Cyber Threat Intelligence & Analytical Systems** | CTI, OSINT, intelligence requirements, source evaluation, adversary-behavior analysis, knowledge graphs, entity resolution, multi-source data correlation, structured analytical methods. |
-| **Reverse Engineering & Malware Analysis** | Binary analysis, assembly, operating-system internals, firmware inspection, memory forensics, isolated malware analysis, behavioral detection, YARA and Sigma. |
+| **Malware Analysis & Controlled Research Development** | Reverse engineering, binary and memory forensics, Windows and Linux internals, malware behavior analysis, sandbox engineering, benign adversary simulations, detection-tool development, YARA and Sigma. |
 | **FPGA, ASIC & Computer Architecture** | Verilog, SystemVerilog, VHDL, RTL design, functional verification, digital signal processing, reconfigurable computing, hardware acceleration, hardware/software co-design. |
 | **Embedded Systems & Hardware Security** | Microcontrollers, RTOS, embedded Linux, device identity, secure boot, firmware integrity, hardware roots of trust, trusted interfaces, fault tolerance. |
 | **Aerospace & Space Systems** | Avionics assurance, satellite and spacecraft computing, telemetry, space communications, ground-segment security, radiation-tolerant computing, fault detection and recovery. |
@@ -53,6 +55,21 @@ This repository serves as the index to my evolving research interests, engineeri
 | **AI, Data & High-Performance Computing** | Machine learning, trustworthy AI, analytical pipelines, graph computing, numerical methods, parallel architectures, performance profiling, low-latency systems. |
 | **Quantum Computing & Quantum Information Science** | Quantum circuits, quantum algorithms, simulation, quantum error correction, quantum architectures, quantum-classical integration, quantum information theory. |
 | **Blockchain, Cryptography & Digital Assets** | Distributed systems, consensus, smart-contract security, cryptographic protocols, zero-knowledge proofs, on-chain analytics, digital-asset infrastructure, quantitative computing. |
+
+## Malware Analysis & Controlled Research Development
+
+My research interests include understanding malicious software at the binary, operating-system, memory and network levels, and translating that understanding into defensive engineering, reproducible analysis and reliable detection capabilities.
+
+| Research discipline | Technical development interests |
+| --- | --- |
+| **Malware analysis & reverse engineering** | PE and ELF formats, assembly, static and dynamic analysis, control-flow analysis, debugging and behavioral characterization. |
+| **Operating-system internals** | Windows and Linux processes, memory management, executable loading, system interfaces and security boundaries. |
+| **Digital forensics & incident response** | Memory and disk artifacts, network evidence, event correlation, timeline reconstruction and evidence integrity. |
+| **Controlled development & adversary simulation** | Non-destructive, synthetic test programs and benign behavior emulation for validating defensive controls within isolated, authorized laboratories. |
+| **Detection engineering & threat hunting** | YARA, Sigma, telemetry analysis, detection hypotheses, false-positive evaluation, ATT&CK mapping and measurable coverage. |
+| **Security research tool development** | Binary parsers, analysis automation, sandbox instrumentation, forensic utilities and reproducible reporting pipelines. |
+
+Intended public deliverables include documented malware-analysis case studies, defensive research tools, synthetic test fixtures, detection rules and validation results. Public experiments prioritize containment, non-destructive behavior, explicit authorization and responsible disclosure; deployable malicious payloads are outside the publication scope.
 
 ## Quantum Computing & Quantum Engineering
 
@@ -111,6 +128,7 @@ These technologies represent my current study and intended implementation toolch
 | --- | --- |
 | Threat Intelligence Engineering | Structured CTI/SQL laboratory, data schemas, analytical queries, provenance assessments, reproducible case studies. |
 | Security Research & Detection | Authorized laboratory assessments, defensive tools, controlled analysis reports and validated detection rules. |
+| Malware Analysis & Research Development | Reverse-engineering reports, forensic utilities, benign simulation fixtures, sandbox experiments and reproducible detection evaluations. |
 | FPGA & Digital Systems | RTL modules, self-checking testbenches, simulation waveforms, synthesis and timing reports. |
 | Embedded & Firmware Assurance | Device threat models, integrity tests, interface studies and documented failure analysis. |
 | Aerospace, Space & Critical Systems | Non-weaponized simulations, resilience experiments, safety requirements and verification matrices. |
@@ -138,6 +156,14 @@ Each substantive project should establish:
 
 I distinguish exploratory studies, prototypes, validated experiments and production-ready implementations. The purpose of this portfolio is to demonstrate progress through engineering evidence rather than titles or unsupported claims.
 
+## U.S. Research & Engineering Orientation
+
+My long-term professional direction is centered on the United States technology and research ecosystem, particularly advanced cybersecurity, national security technology, aerospace and space systems, semiconductor engineering, quantum information science and mission-critical computing.
+
+I aim to develop a portfolio relevant to U.S. research laboratories and high-assurance engineering organizations through rigorous technical writing in American English, reproducible experimental methods, secure-by-design architectures, disciplined verification and evidence-based reporting. Particular interests include critical infrastructure protection, trusted computing, cyber resilience, secure supply chains and dependable systems engineering.
+
+This is a statement of research and career direction, not a claim of U.S. citizenship, security clearance, institutional affiliation, employment or eligibility for restricted programs.
+
 ## Technical reference framework
 
 Selected public resources guiding my research and engineering study:
@@ -153,7 +179,7 @@ These references are study resources, not claims of certification or formal comp
 
 ## Research conduct & professional direction
 
-My public security research is limited to owned systems, explicitly authorized assessments and controlled laboratory environments. Malware studies prioritize isolation and defensive analysis. Aerospace, defense, autonomous-system and human-augmentation experiments prioritize safety, lawful research, privacy, human oversight and non-weaponized test platforms.
+My public security research is limited to owned systems, explicitly authorized assessments and controlled laboratory environments. Malware analysis and controlled research development prioritize isolation, benign simulation, defensive validation and responsible publication. Aerospace, defense, autonomous-system and human-augmentation experiments prioritize safety, lawful research, privacy, human oversight and non-weaponized test platforms.
 
 My long-term interests include frontier science, quantum engineering, advanced engineering R&D, national security technology, intelligence systems, cyber defense, aerospace and space computing, trusted electronics and high-reliability infrastructure. I make no claim of military or intelligence service, security clearance, access to restricted systems, or institutional affiliation.
 
