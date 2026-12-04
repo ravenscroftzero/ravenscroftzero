@@ -1,14 +1,34 @@
-# Adrian Marshall Ravenscroft
+<h1 align="center">ADRIAN MARSHALL RAVENSCROFT</h1>
 
-**Independent Technical Research & Engineering Portfolio**
+<h3 align="center">FRONTIER SCIENCE &amp; ADVANCED SYSTEMS ENGINEERING</h3>
 
-Cybersecurity · Intelligence Systems · Advanced Hardware · Aerospace & Defense · Frontier Technology · Decentralized Systems
+<p align="center">
+  Independent Research &amp; Engineering Portfolio
+</p>
 
-> Understand the system. Build from first principles. Engineer for resilience. Demonstrate with evidence.
+<p align="center">
+  Cybersecurity &nbsp;·&nbsp; Intelligence Systems &nbsp;·&nbsp; Aerospace &amp; Defense<br>
+  Quantum Computing &nbsp;·&nbsp; Advanced Hardware &nbsp;·&nbsp; Human-Machine Systems<br>
+  Decentralized Systems &nbsp;·&nbsp; Frontier Technology R&amp;D
+</p>
+
+<p align="center">
+  <em>First Principles. Technical Independence. Engineering Rigor. Evidence.</em>
+</p>
+
+---
+
+<p align="center">
+  <a href="#research-direction">Research Direction</a> &nbsp;|&nbsp;
+  <a href="#core-research-domains">Core Domains</a> &nbsp;|&nbsp;
+  <a href="#quantum-computing--quantum-engineering">Quantum Engineering</a> &nbsp;|&nbsp;
+  <a href="#frontier-science--advanced-technology-rd">Frontier R&amp;D</a> &nbsp;|&nbsp;
+  <a href="#research-portfolio">Portfolio</a>
+</p>
 
 ## Research direction
 
-I am developing an interdisciplinary engineering portfolio at the intersection of cybersecurity, intelligence technology, electrical and electronic systems, advanced computing, aerospace, and defense-system assurance.
+I am developing an interdisciplinary engineering portfolio at the intersection of cybersecurity, intelligence technology, electrical and electronic systems, advanced computing, quantum information science, aerospace, and defense-system assurance.
 
 Building on a foundation in electrical and electronic technology, I am extending my studies into low-level software, programmable hardware, secure cyber-physical systems, analytical infrastructure, and emerging technologies. My long-term objective is to contribute to the research and development of trustworthy, high-performance systems operating under demanding technical and environmental constraints.
 
@@ -31,7 +51,25 @@ This repository serves as the index to my evolving research interests, engineeri
 | **RF, Communications & Electronic Systems** | Software-defined radio, digital communications, spectrum analysis, RF sensing, digital signal processing, electromagnetic compatibility, communication resilience. |
 | **Human Augmentation & Wearable Systems** | Human-machine interfaces, wearable computing, biosignal processing, non-invasive neurotechnology, assistive exoskeletons, human factors, safety and privacy. |
 | **AI, Data & High-Performance Computing** | Machine learning, trustworthy AI, analytical pipelines, graph computing, numerical methods, parallel architectures, performance profiling, low-latency systems. |
+| **Quantum Computing & Quantum Information Science** | Quantum circuits, quantum algorithms, simulation, quantum error correction, quantum architectures, quantum-classical integration, quantum information theory. |
 | **Blockchain, Cryptography & Digital Assets** | Distributed systems, consensus, smart-contract security, cryptographic protocols, zero-knowledge proofs, on-chain analytics, digital-asset infrastructure, quantitative computing. |
+
+## Quantum Computing & Quantum Engineering
+
+Quantum computing is a distinct long-term research direction in my portfolio, connecting mathematics, physics, computer architecture, electronics, cryptography and high-performance computing. My interests span the full stack, from the physical behavior of quantum devices to algorithms, control electronics and the verification of computational results.
+
+| Research area | Technical development interests |
+| --- | --- |
+| **Quantum information & mathematical foundations** | Complex vector spaces, tensor products, quantum states, measurement, entanglement, density matrices and quantum channels. |
+| **Quantum algorithms & software** | Quantum circuit design, algorithm simulation, variational methods, quantum Fourier transform, complexity analysis and classical baselines. |
+| **Quantum hardware & device physics** | Superconducting qubits, trapped ions, neutral atoms, photonic and spin-based architectures; coherence, noise and physical implementation trade-offs. |
+| **Quantum control & instrumentation** | RF and microwave electronics, precision timing, FPGA-based laboratory control, signal acquisition, calibration and readout principles. |
+| **Fault-tolerant quantum computing** | Error models, stabilizer codes, surface codes, logical qubits, error-correction simulation and resource estimation. |
+| **Hybrid quantum-classical architectures** | Classical orchestration, compiler fundamentals, HPC integration, scheduling, simulation and reproducible performance evaluation. |
+| **Quantum security & communications** | Quantum information security, quantum key distribution fundamentals, post-quantum cryptography, crypto-agility and migration assurance. |
+| **Quantum sensing & metrology** | Precision measurement, noise characterization, atomic sensing fundamentals and uncertainty analysis. |
+
+Planned public work includes small quantum-circuit simulations, numerical experiments, noise-model comparisons, error-correction demonstrations and documented classical-versus-quantum benchmarks. These are research objectives, not claims of access to quantum hardware or demonstrated quantum advantage.
 
 ## Frontier Science & Advanced Technology R&D
 
@@ -44,7 +82,9 @@ Beyond conventional software and hardware engineering, I am interested in the in
 | **Intelligence engineering** | Knowledge representation, graph-based analysis, temporal reasoning, multimodal data fusion, uncertainty quantification, explainable decision-support systems. |
 | **Space and extreme-environment systems** | Radiation effects on electronics, resilient onboard computing, delay-tolerant networking, satellite cybersecurity, autonomous fault management. |
 | **Advanced sensing and edge intelligence** | FPGA-based signal processing, edge AI, event-based sensors, distributed sensing, sensor-data provenance, low-power inference. |
-| **Quantum and advanced physics** | Quantum information fundamentals, quantum sensing, precision measurement, semiconductor physics, advanced materials and their computing applications. |
+| **Advanced physics & materials** | Semiconductor physics, superconductivity, integrated photonics, cryogenic electronics fundamentals, advanced materials and precision instrumentation. |
+| **Space computing & scientific instrumentation** | Onboard data processing, scientific sensor interfaces, dependable computing, radiation-effects modeling and instrument calibration. |
+| **High-assurance computing** | Formal methods, model checking, memory-safe systems, deterministic execution, fault-tolerant architectures and trustworthy AI evaluation. |
 | **Human-machine integration** | Human-centered wearable architectures, non-invasive neural interfaces, physiological sensing, augmented reality, ergonomic and ethical design. |
 | **Critical infrastructure and field systems** | Cyber-physical resilience, industrial control security, offline-first diagnostics, dependable power-constrained systems, recovery-oriented engineering. |
 
@@ -60,6 +100,7 @@ These technologies represent my current study and intended implementation toolch
 | Security research | Isolated labs, packet analysis, static and dynamic analysis, forensics, YARA, Sigma |
 | Intelligence & data | SQL, JSON, HTTP APIs, relational and graph modeling, statistical analysis, data provenance |
 | Infrastructure | Linux, Git, GitHub, virtualization, containers, automated testing, observability |
+| Quantum computing (planned study) | Python-based quantum simulation, Qiskit, Cirq, quantum circuit modeling, noise analysis |
 | Mathematics & computation | Linear algebra, probability, statistics, numerical analysis, algorithms, optimization, DSP |
 
 ## Research portfolio
@@ -75,6 +116,7 @@ These technologies represent my current study and intended implementation toolch
 | Aerospace, Space & Critical Systems | Non-weaponized simulations, resilience experiments, safety requirements and verification matrices. |
 | RF, Edge & Field Computing | Signal-processing experiments, portable diagnostic prototypes, sensor tests and recovery procedures. |
 | Blockchain & Quantitative Engineering | Local test-network studies, smart-contract assurance, cryptographic experiments and reproducible performance benchmarks. |
+| Quantum Computing & Information Science | Quantum circuit notebooks, reproducible simulations, noise studies, error-correction models and classical baseline comparisons. |
 | Frontier Technology | Literature reviews, feasibility studies, experimental prototypes and documented trade-offs. |
 
 The CTI-SQL laboratory is an initial development direction described in my research plan. Repository links, implementation status, test results and measured performance will be added as work becomes available. No planned project is represented as a completed or validated system.
@@ -113,10 +155,12 @@ These references are study resources, not claims of certification or formal comp
 
 My public security research is limited to owned systems, explicitly authorized assessments and controlled laboratory environments. Malware studies prioritize isolation and defensive analysis. Aerospace, defense, autonomous-system and human-augmentation experiments prioritize safety, lawful research, privacy, human oversight and non-weaponized test platforms.
 
-My long-term interests include advanced engineering R&D, national security technology, intelligence systems, cyber defense, aerospace and space computing, trusted electronics and high-reliability infrastructure. I make no claim of military or intelligence service, security clearance, access to restricted systems, or institutional affiliation.
+My long-term interests include frontier science, quantum engineering, advanced engineering R&D, national security technology, intelligence systems, cyber defense, aerospace and space computing, trusted electronics and high-reliability infrastructure. I make no claim of military or intelligence service, security clearance, access to restricted systems, or institutional affiliation.
 
 ---
 
-**RAVENSCROFTZERO** · Independent study, engineering development & research documentation
+<p align="center"><strong>RAVENSCROFTZERO</strong></p>
 
-[GitHub](https://github.com/ravenscroftzero)
+<p align="center"><em>Research with rigor. Engineer with purpose. Publish with evidence.</em></p>
+
+<p align="center"><a href="https://github.com/ravenscroftzero">GitHub</a></p>
