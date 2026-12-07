@@ -1,60 +1,93 @@
 <h1 align="center">ADRIAN MARSHALL RAVENSCROFT</h1>
 
-<h3 align="center">FRONTIER SCIENCE &amp; ADVANCED SYSTEMS ENGINEERING</h3>
+<h3 align="center">QUANTITATIVE FINANCE · DIGITAL ASSETS · BLOCKCHAIN · QUANTUM COMPUTING</h3>
 
 <p align="center">
-  Independent Research &amp; Engineering Portfolio
+  Independent Research &amp; Engineering Portfolio<br>
+  Financial Computing &nbsp;·&nbsp; Cryptography &nbsp;·&nbsp; Verifiable Systems
 </p>
 
 <p align="center">
-  Cybersecurity &nbsp;·&nbsp; Intelligence Systems &nbsp;·&nbsp; Aerospace &amp; Defense<br>
-  Malware Research &nbsp;·&nbsp; Reverse Engineering &nbsp;·&nbsp; Cyber Resilience<br>
-  Quantum Computing &nbsp;·&nbsp; Advanced Hardware &nbsp;·&nbsp; Human-Machine Systems<br>
-  Decentralized Systems &nbsp;·&nbsp; Frontier Technology R&amp;D
-</p>
-
-<p align="center">
-  <em>First Principles. Technical Independence. Engineering Rigor. Evidence.</em>
+  <em>Mathematical rigor. Secure architecture. Reproducible evidence.</em>
 </p>
 
 ---
 
 <p align="center">
   <a href="#research-direction">Research Direction</a> &nbsp;|&nbsp;
-  <a href="#core-research-domains">Core Domains</a> &nbsp;|&nbsp;
-  <a href="#malware-analysis--controlled-research-development">Malware Research</a> &nbsp;|&nbsp;
-  <a href="#quantum-computing--quantum-engineering">Quantum Engineering</a> &nbsp;|&nbsp;
-  <a href="#frontier-science--advanced-technology-rd">Frontier R&amp;D</a> &nbsp;|&nbsp;
-  <a href="#research-portfolio">Portfolio</a>
+  <a href="#primary-research-agenda">Primary Agenda</a> &nbsp;|&nbsp;
+  <a href="#current-research">Current Research</a> &nbsp;|&nbsp;
+  <a href="#supporting-engineering-domains">Engineering Domains</a> &nbsp;|&nbsp;
+  <a href="#research-portfolio">Portfolio</a> &nbsp;|&nbsp;
+  <a href="#engineering-methodology">Methodology</a>
 </p>
 
 ## Research direction
 
-I am developing an interdisciplinary engineering portfolio at the intersection of cybersecurity, intelligence technology, electrical and electronic systems, advanced computing, quantum information science, aerospace, and defense-system assurance.
+I am building an independent research and engineering portfolio focused on the intersection of financial markets, digital assets, blockchain infrastructure, quantitative computing and quantum information science.
 
-Building on a foundation in electrical and electronic technology, I am extending my studies into low-level software, programmable hardware, secure cyber-physical systems, analytical infrastructure, and emerging technologies. My long-term objective is to contribute to the research and development of trustworthy, high-performance systems operating under demanding technical and environmental constraints.
+My central research question is how financial and computational systems can remain mathematically reliable, secure, auditable and efficient under uncertainty, adversarial conditions and real-world resource constraints.
 
-I am particularly interested in problems where observability is limited, resources are constrained, information is uncertain, and failure carries significant consequences. My approach emphasizes first-principles reasoning, systems-level understanding, experimental validation, and technical independence.
+My near-term priority is classical quantitative and financial computing: numerical accuracy, statistical inference, market data, risk models and ledger integrity. I am extending this work toward cryptographic protocols, secure financial infrastructure, hardware acceleration and quantum computing, with cybersecurity and advanced systems engineering providing the technical foundation.
 
-This repository serves as the index to my evolving research interests, engineering development, experiments, and future technical publications. The disciplines below describe a research and learning agenda, not a claim of established professional expertise.
+This profile documents an evolving research and learning agenda. It does not claim established professional expertise, investment performance, institutional affiliation or production-ready capabilities.
 
-## Core research domains
+## Primary research agenda
+
+The following order reflects strategic research priorities, not claims of equal maturity or simultaneous implementation.
+
+| Priority | Research domain | Technical focus |
+| :--- | :--- | :--- |
+| 01 | **Crypto & Digital Assets** | Digital-asset market structure, exchange infrastructure, order books, liquidity, derivatives, on-chain analytics, custody architecture and operational risk. |
+| 02 | **Finance & Financial Engineering** | Asset pricing, financial mathematics, accounting invariants, portfolio construction, derivatives valuation, risk measurement, stress testing and financial infrastructure. |
+| 03 | **Blockchain & Cryptographic Systems** | Distributed ledgers, consensus, transaction semantics, smart-contract assurance, cryptographic primitives, zero-knowledge proofs, protocol security and post-quantum migration. |
+| 04 | **Quantitative Research & Computing** | Probability, statistics, time-series analysis, stochastic processes, numerical methods, optimization, Monte Carlo simulation, market microstructure, backtesting and model validation. |
+| 05 | **Quantum Computing & Quantum Information** | Quantum algorithms, circuit simulation, error correction, quantum-classical architectures, quantum device physics, resource estimation and rigorous classical baseline comparisons. |
+
+### Cross-disciplinary research questions
+
+- How do numerical representation and rounding affect financial calculations and distributed-ledger consistency?
+- How can quantitative models be evaluated against out-of-sample data, transaction costs, uncertainty and reproducible statistical baselines?
+- How can financial infrastructure maintain integrity, recoverability and auditability across software, cryptography and hardware trust boundaries?
+- Where can FPGA acceleration or parallel computing improve measured throughput and latency without sacrificing correctness?
+- Under what assumptions, if any, can quantum or quantum-inspired algorithms offer a meaningful computational advantage over classical methods?
+
+Quantum finance remains exploratory. Any claimed computational advantage would require explicit resource assumptions, error models and a competitive classical baseline. Post-quantum cryptography is treated separately from quantum computing.
+
+## Current research
+
+### [EPISTALYX](https://github.com/ravenscroftzero/EPISTALYX) — Scientific Intelligence and Verifiable Computing
+
+**R001 — Numerical Accuracy in Elementary Computational Systems**
+
+| Item | Description |
+| --- | --- |
+| Status | Initial research and design phase |
+| Research problem | Representation, arithmetic, rounding behavior, computational error and test methodology |
+| Initial applications | Financial calculations, quantitative computing and blockchain monetary amounts |
+| Planned comparisons | Binary floating-point, decimal arithmetic and integer monetary representations against reference calculations |
+| Intended outputs | Numerical routines, self-checking tests, documented experiments and a reproducible technical report |
+
+The initial milestone is a limited demonstrator targeted for April 1, 2027, subject to technical readiness. No experimental findings, validated software release, trading performance or scientific breakthrough are claimed at this stage.
+
+## Supporting engineering domains
+
+These disciplines support the primary research agenda while remaining independent long-term research interests.
 
 | Domain | Research and development interests |
 | --- | --- |
-| **Cybersecurity & Security Engineering** | Systems security, secure architecture, vulnerability research in authorized environments, threat modeling, application and API security, detection engineering, incident response, cyber resilience. |
-| **Cyber Threat Intelligence & Analytical Systems** | CTI, OSINT, intelligence requirements, source evaluation, adversary-behavior analysis, knowledge graphs, entity resolution, multi-source data correlation, structured analytical methods. |
-| **Malware Analysis & Controlled Research Development** | Reverse engineering, binary and memory forensics, Windows and Linux internals, malware behavior analysis, sandbox engineering, benign adversary simulations, detection-tool development, YARA and Sigma. |
-| **FPGA, ASIC & Computer Architecture** | Verilog, SystemVerilog, VHDL, RTL design, functional verification, digital signal processing, reconfigurable computing, hardware acceleration, hardware/software co-design. |
-| **Embedded Systems & Hardware Security** | Microcontrollers, RTOS, embedded Linux, device identity, secure boot, firmware integrity, hardware roots of trust, trusted interfaces, fault tolerance. |
-| **Aerospace & Space Systems** | Avionics assurance, satellite and spacecraft computing, telemetry, space communications, ground-segment security, radiation-tolerant computing, fault detection and recovery. |
-| **Defense Technology & Mission-System Assurance** | Defense electronics, C4ISR architecture studies, secure interoperability, safety-critical subsystem isolation, mission-system resilience, independent safeguards, verification and validation. |
-| **Robotics & Autonomous Systems** | Non-weaponized UAS, autonomous-system safety, sensor fusion, navigation integrity, secure telemetry, simulation, human oversight, hardware-in-the-loop verification. |
-| **RF, Communications & Electronic Systems** | Software-defined radio, digital communications, spectrum analysis, RF sensing, digital signal processing, electromagnetic compatibility, communication resilience. |
-| **Human Augmentation & Wearable Systems** | Human-machine interfaces, wearable computing, biosignal processing, non-invasive neurotechnology, assistive exoskeletons, human factors, safety and privacy. |
-| **AI, Data & High-Performance Computing** | Machine learning, trustworthy AI, analytical pipelines, graph computing, numerical methods, parallel architectures, performance profiling, low-latency systems. |
-| **Quantum Computing & Quantum Information Science** | Quantum circuits, quantum algorithms, simulation, quantum error correction, quantum architectures, quantum-classical integration, quantum information theory. |
-| **Blockchain, Cryptography & Digital Assets** | Distributed systems, consensus, smart-contract security, cryptographic protocols, zero-knowledge proofs, on-chain analytics, digital-asset infrastructure, quantitative computing. |
+| **Cybersecurity & Security Engineering** | Financial infrastructure security, authorized vulnerability research, secure architecture, application and API security, threat modeling, incident response and cyber resilience. |
+| **Cyber Threat Intelligence & Analytical Systems** | CTI, OSINT, fraud and threat analysis, source evaluation, knowledge graphs, entity resolution, data correlation and structured analytical methods. |
+| **Malware Analysis & Reverse Engineering** | Binary and memory forensics, operating-system internals, controlled malware analysis, sandbox engineering, benign simulations, detection tools, YARA and Sigma. |
+| **AI, Data & High-Performance Computing** | Machine learning, trustworthy AI, financial data pipelines, graph computing, numerical verification, parallel computing and low-latency systems. |
+| **FPGA, ASIC & Computer Architecture** | Verilog, SystemVerilog, VHDL, RTL verification, reconfigurable computing, cryptographic acceleration, low-latency data processing and hardware/software co-design. |
+| **Embedded Systems & Hardware Security** | Microcontrollers, RTOS, embedded Linux, secure boot, firmware integrity, hardware roots of trust, trusted interfaces and fault tolerance. |
+| **Aerospace & Space Systems** | Avionics assurance, spacecraft computing, telemetry, space communications, ground-segment security and radiation-tolerant computing. |
+| **Defense Technology & Mission-System Assurance** | Defense electronics, C4ISR architecture studies, secure interoperability, safety-critical subsystem isolation, resilience and verification. |
+| **Robotics & Autonomous Systems** | Non-weaponized UAS, autonomous-system safety, sensor fusion, navigation integrity, secure telemetry, simulation and human oversight. |
+| **RF, Communications & Electronic Systems** | Software-defined radio, digital communications, RF sensing, spectrum analysis, DSP, electromagnetic compatibility and communication resilience. |
+| **Human Augmentation & Wearable Systems** | Human-machine interfaces, wearable computing, biosignal processing, non-invasive neurotechnology, assistive exoskeletons, safety and privacy. |
+| **Frontier Science & Materials** | Semiconductor physics, integrated photonics, advanced materials, precision instrumentation and next-generation computing architectures. |
 
 ## Malware Analysis & Controlled Research Development
 
@@ -73,7 +106,7 @@ Intended public deliverables include documented malware-analysis case studies, d
 
 ## Quantum Computing & Quantum Engineering
 
-Quantum computing is a distinct long-term research direction in my portfolio, connecting mathematics, physics, computer architecture, electronics, cryptography and high-performance computing. My interests span the full stack, from the physical behavior of quantum devices to algorithms, control electronics and the verification of computational results.
+Quantum computing is a primary strategic research direction, pursued initially through mathematical foundations, classical simulation and reproducible experiments. It connects mathematics, physics, computer architecture, electronics, cryptography and high-performance computing. My interests span the full stack, from the physical behavior of quantum devices to algorithms, control electronics and the verification of computational results.
 
 | Research area | Technical development interests |
 | --- | --- |
@@ -111,6 +144,8 @@ These technologies represent my current study and intended implementation toolch
 
 | Engineering layer | Languages, tools and methods |
 | --- | --- |
+| Quantitative & financial computing | Python, NumPy, pandas, SciPy, decimal and fixed-point arithmetic, statistical modeling, simulation and reproducible notebooks (study and planned use) |
+| Blockchain & cryptography | Bitcoin and Ethereum protocol study, Solidity, local test networks, cryptographic libraries and test vectors (study and planned use) |
 | Systems programming | Python, C, C++, Rust, Bash, assembly fundamentals |
 | Digital hardware | Verilog, SystemVerilog, VHDL, RTL simulation, synthesis, timing analysis |
 | Embedded & electronics | Embedded Linux, RTOS, GDB, SPI, I2C, UART, JTAG, SWD, laboratory instrumentation |
@@ -126,6 +161,9 @@ These technologies represent my current study and intended implementation toolch
 
 | Research track | Intended public deliverables |
 | --- | --- |
+| Financial & Quantitative Computing | Reference arithmetic, financial time-series experiments, risk simulations, cost-aware backtests and documented model limitations. |
+| Crypto & Blockchain Engineering | Local test-network studies, ledger invariants, smart-contract assurance, cryptographic experiments and reproducible performance benchmarks. |
+| Quantum Computing & Information Science | Quantum circuit notebooks, reproducible simulations, noise studies, error-correction models and classical baseline comparisons. |
 | Threat Intelligence Engineering | Structured CTI/SQL laboratory, data schemas, analytical queries, provenance assessments, reproducible case studies. |
 | Security Research & Detection | Authorized laboratory assessments, defensive tools, controlled analysis reports and validated detection rules. |
 | Malware Analysis & Research Development | Reverse-engineering reports, forensic utilities, benign simulation fixtures, sandbox experiments and reproducible detection evaluations. |
@@ -133,17 +171,17 @@ These technologies represent my current study and intended implementation toolch
 | Embedded & Firmware Assurance | Device threat models, integrity tests, interface studies and documented failure analysis. |
 | Aerospace, Space & Critical Systems | Non-weaponized simulations, resilience experiments, safety requirements and verification matrices. |
 | RF, Edge & Field Computing | Signal-processing experiments, portable diagnostic prototypes, sensor tests and recovery procedures. |
-| Blockchain & Quantitative Engineering | Local test-network studies, smart-contract assurance, cryptographic experiments and reproducible performance benchmarks. |
-| Quantum Computing & Information Science | Quantum circuit notebooks, reproducible simulations, noise studies, error-correction models and classical baseline comparisons. |
 | Frontier Technology | Literature reviews, feasibility studies, experimental prototypes and documented trade-offs. |
 
-The CTI-SQL laboratory is an initial development direction described in my research plan. Repository links, implementation status, test results and measured performance will be added as work becomes available. No planned project is represented as a completed or validated system.
+EPISTALYX R001 is the first documented research cycle. Other tracks, including the CTI-SQL laboratory, remain planned or exploratory unless linked to published evidence. The roadmap is a staged agenda rather than a commitment to develop all tracks concurrently. Repository links, implementation status, tests and measured results will be added as work becomes available.
 
 ## Engineering methodology
 
 My objective is to develop systems that can be understood, inspected, tested and independently reproduced.
 
 **First principles → Requirements → Architecture → Implementation → Verification → Measurement → Research documentation**
+
+For financial and quantitative experiments, the protocol additionally requires explicit data provenance, chronological train/test separation where applicable, leakage checks, transaction-cost assumptions, reference baselines and uncertainty reporting. For cryptographic and ledger experiments, it requires test vectors, explicit invariants and isolated test environments.
 
 Each substantive project should establish:
 
@@ -158,7 +196,7 @@ I distinguish exploratory studies, prototypes, validated experiments and product
 
 ## U.S. Research & Engineering Orientation
 
-My long-term professional direction is centered on the United States technology and research ecosystem, particularly advanced cybersecurity, national security technology, aerospace and space systems, semiconductor engineering, quantum information science and mission-critical computing.
+My long-term professional direction is centered on the United States technology and research ecosystem, particularly quantitative research, financial technology, digital-asset infrastructure, cryptographic engineering, quantum information science, semiconductor engineering and high-assurance computing. Cybersecurity, aerospace and mission-critical systems remain complementary interests.
 
 I aim to develop a portfolio relevant to U.S. research laboratories and high-assurance engineering organizations through rigorous technical writing in American English, reproducible experimental methods, secure-by-design architectures, disciplined verification and evidence-based reporting. Particular interests include critical infrastructure protection, trusted computing, cyber resilience, secure supply chains and dependable systems engineering.
 
@@ -167,6 +205,13 @@ This is a statement of research and career direction, not a claim of U.S. citize
 ## Technical reference framework
 
 Selected public resources guiding my research and engineering study:
+
+- [Python — Floating-Point Arithmetic](https://docs.python.org/3/tutorial/floatingpoint.html) · [Decimal Arithmetic](https://docs.python.org/3/library/decimal.html)
+- [MIT OpenCourseWare](https://ocw.mit.edu/) — mathematics, computer science and finance
+- [Federal Reserve Economic Data (FRED)](https://fred.stlouisfed.org/) — economic data
+- [Bitcoin Developer Documentation](https://developer.bitcoin.org/) · [Ethereum Developer Documentation](https://ethereum.org/en/developers/docs/)
+- [NIST Post-Quantum Cryptography](https://csrc.nist.gov/projects/post-quantum-cryptography)
+- [IBM Quantum Learning](https://learning.quantum.ibm.com/) — quantum information and algorithms
 
 - [NIST SP 800-160 — Systems Security Engineering](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final)
 - [NIST SP 800-160 Vol. 2 — Cyber-Resilient Systems](https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final)
@@ -181,7 +226,9 @@ These references are study resources, not claims of certification or formal comp
 
 My public security research is limited to owned systems, explicitly authorized assessments and controlled laboratory environments. Malware analysis and controlled research development prioritize isolation, benign simulation, defensive validation and responsible publication. Aerospace, defense, autonomous-system and human-augmentation experiments prioritize safety, lawful research, privacy, human oversight and non-weaponized test platforms.
 
-My long-term interests include frontier science, quantum engineering, advanced engineering R&D, national security technology, intelligence systems, cyber defense, aerospace and space computing, trusted electronics and high-reliability infrastructure. I make no claim of military or intelligence service, security clearance, access to restricted systems, or institutional affiliation.
+Financial and digital-asset research is educational and experimental, not investment advice or a representation of trading results. Initial experiments use synthetic, public or appropriately licensed data and isolated test networks; live trading, real-asset custody and production cryptography are outside the initial scope.
+
+My long-term interests also include frontier science, quantum engineering, advanced engineering R&D, national security technology, intelligence systems, cyber defense, aerospace and space computing, trusted electronics and high-reliability infrastructure. I make no claim of military or intelligence service, security clearance, access to restricted systems, or institutional affiliation.
 
 ---
 
