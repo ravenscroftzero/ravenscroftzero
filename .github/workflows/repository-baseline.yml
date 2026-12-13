@@ -1,0 +1,60 @@
+name: Repository baseline
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: baseline-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  repository_checks:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    steps:
+      - name: Read repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check tracked documents and policy
+        run: python3 scripts/check_repo_policy.py
+      - name: Test policy failure cases
+        run: python3 -m unittest discover -s tests -p 'test_*.py' -v
+
+  secret_scan:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    steps:
+      - name: Read available history
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Scan available Git history
+        shell: bash
+        env:
+          GITLEAKS_IMAGE: ghcr.io/gitleaks/gitleaks@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f
+        run: |
+          set -euo pipefail
+          scan_log=$(mktemp)
+          trap 'rm -f "$scan_log"' EXIT
+          scan_status=0
+          docker run --rm --network none --cap-drop ALL \
+            --security-opt no-new-privileges --user "$(id -u):$(id -g)" \
+            -e GIT_CONFIG_COUNT=1 -e GIT_CONFIG_KEY_0=safe.directory \
+            -e GIT_CONFIG_VALUE_0=/repo \
+            -v "$GITHUB_WORKSPACE:/repo:ro" "$GITLEAKS_IMAGE" \
+            git /repo --log-opts="--all" --redact=100 --no-banner \
+            --ignore-gitleaks-allow --exit-code=1 --log-level=error \
+            >"$scan_log" 2>&1 || scan_status=$?
+          if [ "$scan_status" -ne 0 ]; then
+            echo 'FAIL: secret scan reported findings or could not complete. Review privately; raw output is suppressed.'
+            exit 1
+          fi
+          echo 'PASS: no findings in the available Git history scanned by Gitleaks.'
