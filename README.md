@@ -168,3 +168,7 @@ These are public learning and research references, not claims of affiliation or 
 <p align="center"><em>Research with rigor. Engineer with purpose. Publish with evidence.</em></p>
 
 <p align="center"><a href="https://github.com/ravenscroftzero">GitHub</a></p>
+
+## Repository guidance
+
+See the [contribution workflow](CONTRIBUTING.md) and [security reporting policy](SECURITY.md).

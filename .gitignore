@@ -1,0 +1,31 @@
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+.secrets/
+secrets.local/
+credentials.local.*
+*.private.key
+*-private.pem
+id_rsa
+id_ed25519
+
+# Secret-detection reports can contain sensitive values; keep them out of Git.
+gl-secret-detection-report*.json
+
+# Local Python and editor/runtime output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+*.swp
+
+# These patterns are a convenience, not a secret scanner or access control.
+# Public certificates and ordinary *.pem files are intentionally not blanket-ignored.
+
+# Local secret-scanner output is not a repository artifact.
+gitleaks-report*.json
+.gitleaks-local.log
