@@ -1,6 +1,6 @@
 <h1 align="center">ADRIAN MARSHALL RAVENSCROFT</h1>
 
-<h3 align="center">FRONTIER SCIENCE &amp; ADVANCED SYSTEMS ENGINEERING</h3>
+<h3 align="center">Independent Research &amp; Engineering</h3>
 
 <p align="center">
   Independent Research &amp; Engineering Portfolio
@@ -135,6 +135,12 @@ My research approach emphasizes explicit assumptions, mathematical derivation, i
 - **Critical systems:** safety-by-design, human oversight, fault containment, recovery, reliability and independent verification.
 
 I distinguish exploratory research, prototypes, validated experiments and production-ready engineering. Technical credibility is established through evidence rather than titles, speculative claims or institutional names.
+
+## Ravenscroft Industries
+
+Ravenscroft Industries is an independent research initiative in AI, cybersecurity, aerospace engineering, and financial computing. Incorporation is planned for 2027. Current work covers research definitions, reproducible experiments, and demonstrator planning.
+
+[Research and project overview](https://gitlab.com/ravenscroft-industries)
 
 ## Professional direction & research conduct
 
