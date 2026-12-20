@@ -1,35 +1,38 @@
 <h1 align="center">Adrian Marshall Ravenscroft</h1>
 
 <p align="center">
-  <strong>Intelligence Analysis · Defensive Cybersecurity · Defense Systems Engineering</strong>
+  <strong>Defensive Cybersecurity · Intelligence Analysis · Defense Systems Engineering</strong>
 </p>
 
 ## Ravenscroft Industries
 
-**My vision is to build systems that help people recognize threats, judge the evidence and act under pressure.**
+> **Verify the claim. Protect the source.**
 
-An analyst should be able to trace a warning to its source. A defender should know how far a compromise has spread. An operator should recognize a failed sensor even when its last reading looks normal.
+My vision is to build systems that let defenders assess a threat and act under pressure while protecting the identity of the person who raised the alarm.
 
-I’m building **Ravenscroft Industries** in my spare time as an independent research and engineering initiative. My ambition is to grow it into a technology company specializing in secure computing, sensing and communications for defense, aerospace and critical infrastructure.
+**Ravenscroft Industries** is an independent research and engineering initiative I pursue in my spare time. My ambition is to grow it into a technology company building secure computing, sensing and communications systems for defense, aerospace and critical infrastructure.
 
-## Operating principles
+## Cybersecurity manifesto
 
-- **Verify the source.** Trace each claim back to the original observation. Check whether corroborating reports are genuinely independent.
-- **Challenge the assessment.** State the strongest alternative explanation and identify the evidence that would change the decision.
-- **Design for failure.** Define what the system must protect, how it should degrade and how a person can safely regain control.
-- **Protect sensitive information.** Collect only what the decision requires. Keep personal data and operational details out of public work.
+- **Respect anonymity.** Ask what the evidence can establish before asking for a name.
+- **Trace the evidence.** A hundred mirrors of the same post still count as one source. Look for independent confirmation.
+- **Log with restraint.** Each log field needs a purpose, an access policy and a retention limit.
+- **Plan for compromise.** Limit what one compromised account can reach. Test whether recovery still works when a trusted component fails.
+- **Make uncertainty visible.** Separate observation from inference. State what would change the assessment.
 
 ## Research interests
 
-I study **strategic and protective intelligence**, **cyber threat intelligence (CTI)** and **defense systems engineering**. My technical interests span open-source intelligence (OSINT), digital forensics, embedded hardware, signal processing and AI. Across these fields, I use quantitative methods to examine uncertainty and test assumptions.
+I study **cyber threat intelligence (CTI)**, **strategic and protective intelligence** and **privacy engineering**. I’m particularly interested in how analysts assess the credibility of pseudonymous reports using digital forensics and open-source intelligence (OSINT).
+
+My engineering interests extend from firmware and embedded hardware to signal processing, AI and the reliability of defense systems.
 
 <details>
 <summary><strong>Intelligence, cybersecurity and low-level systems</strong></summary>
 
 | Discipline | Research question |
 | --- | --- |
-| **Strategic Intelligence & Cyber Threat Intelligence** | How can an analyst tell whether several open-source reports independently corroborate a cyber threat or repeat the same account? |
-| **Cybersecurity & Security Engineering** | Which events should an application log so a defender can review an access decision without collecting unnecessary personal data? |
+| **Strategic Intelligence & Cyber Threat Intelligence** | How can an analyst assess a claim from an anonymous forum without exposing the person who reported it? |
+| **Cybersecurity & Security Engineering** | How can a messaging system minimize the metadata it retains while preserving enough evidence to investigate abuse? |
 | **Defensive Research & Security Tooling** | How often does a detection rule flag ordinary activity, and which benign examples explain those false alarms? |
 | **Malware Analysis & Reverse Engineering** | Which behaviors can a responder establish from an executable’s structure, and which require observations in an isolated lab? |
 | **Operating Systems & Low-Level Computing** | How do memory protection and process isolation limit the effects of a software fault? |
@@ -131,6 +134,7 @@ These links identify public sources for independent study. They imply no affilia
 <details>
 <summary><strong>Further technical reading</strong></summary>
 
+- [Privacy engineering and risk management](https://www.nist.gov/privacy-framework) · [A history of onion routing](https://www.torproject.org/about/history/)
 - [Bitcoin protocol](https://developer.bitcoin.org/devguide/block_chain.html) · [Ethereum developer documentation](https://ethereum.org/en/developers/docs/)
 - [NIST systems security engineering](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final) · [NIST secure software development](https://csrc.nist.gov/pubs/sp/800/218/final)
 - [MITRE ATT&CK](https://attack.mitre.org/) · [MITRE EMB3D](https://emb3d.mitre.org/)
