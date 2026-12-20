@@ -1,86 +1,53 @@
-<h1 align="center">ADRIAN MARSHALL RAVENSCROFT</h1>
+# Adrian Marshall Ravenscroft
 
-<h3 align="center">Independent Research &amp; Engineering</h3>
+**Intelligence Analysis · Defensive Cybersecurity · Defense Systems Engineering**
 
-<p align="center">
-  <strong>Crypto &amp; Digital Assets, Finance, Blockchain, Quantitative Research and Quantum Computing</strong><br>
-  Cybersecurity, Strategic Intelligence, Aerospace and Defense<br>
-  Semiconductors, Advanced Computing and Human-Machine Systems
-</p>
+I study how analysts assess threats to people and critical systems. One question guides my research. **When two reports agree, do they provide independent evidence?**
 
-<p align="center">
-  <em>First principles, mathematical rigor, technical independence and verifiable evidence</em>
-</p>
+[Research and code](#research-and-code) · [Research interests](#research-interests) · [Public sources](#public-sources)
 
----
+**[Ravenscroft Industries](https://gitlab.com/ravenscroft-industries/public/about)** · Independent research initiative, currently on hold.
 
-<p align="center">
-  <a href="#research-direction">◎ Research Direction</a>&nbsp;&nbsp;&nbsp;
-  <a href="#strategic-research-priorities">◈ Strategic Priorities</a>&nbsp;&nbsp;&nbsp;
-  <a href="#advanced-engineering--scientific-research">⚙︎ Engineering &amp; Science</a><br>
-  <a href="#defense-aerospace--national-security-technology">✈︎ Defense &amp; Aerospace</a>&nbsp;&nbsp;&nbsp;
-  <a href="#frontier-science--human-machine-systems">∑ Frontier Science</a>&nbsp;&nbsp;&nbsp;
-  <a href="#technical-development-stack">⌘ Technical Stack</a><br>
-  <a href="#research-methodology">∴ Methodology</a>&nbsp;&nbsp;&nbsp;
-  <a href="#ravenscroft-industries">✦ Ravenscroft Vision</a>&nbsp;&nbsp;&nbsp;
-  <a href="#professional-direction--research-conduct">◇ Research Conduct</a>
-</p>
+## Two alerts, one source
 
----
+*Fictional exercise in protective intelligence and cyber threat analysis*
 
-## Research direction
+A message in an executive’s name asks staff to bypass the usual approval process and send a private guest list. Two dashboards flag the request.
 
-My research interests lie at the intersection of capital markets, computational science, strategic intelligence and advanced engineering. I am developing an independent research and engineering portfolio focused on fundamental scientific problems and the systems that will define future technological progress.
+| Finding | Assessment |
+| --- | --- |
+| Both alerts point to message `M-17` in the same mail log. | One message generated two alerts. Neither alert independently verifies who sent it. |
+| The sender’s name matches the executive’s. | A genuine request, an impersonation attempt and misuse of a real account all remain plausible. |
 
-My primary research direction encompasses **crypto, finance, blockchain, quantitative research and quantum computing**. These disciplines guide my near-term research while remaining connected to cybersecurity, aerospace, defense technology, semiconductor engineering and frontier science.
+**Decision** — Withhold the list and contact the executive using a previously verified number. A denial warrants incident review. A confirmation still leaves one question open. Is the recipient authorized to receive the list?
 
-Across these fields, I am particularly interested in mathematical accuracy, computational performance, information integrity, system resilience and technologies that remain dependable under demanding physical and computational constraints.
+## Research and code
 
-My approach begins with mathematical and physical foundations and progresses through systems architecture, experimental validation and reproducible technical evidence. These are research interests and development objectives rather than claims of established expertise.
+- **[Repository checks](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/scripts/check_repo_policy.py)** · A Python check for missing documents, unsafe filenames and text errors. The [tests](https://github.com/ravenscroftzero/ravenscroftzero/tree/main/tests) show which failures the check can detect. A [separate workflow job](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/.github/workflows/repository-baseline.yml) scans Git history for secrets.
+- **[AUREX](https://github.com/ravenscroftzero/AUREX)** · Research plan for reliable computation and verifiable AI. The first proposed experiment asks which test cases catch a sign error in a two-term dot product.
 
-## Strategic research priorities
+## Research interests
+
+My priorities are **strategic and protective intelligence**, **cyber threat intelligence** and **the security of defense and aerospace systems**. I study how analysts evaluate open sources, how defenders preserve reliable logs and how engineers test systems that people depend on.
+
+The sections below describe my learning goals and longer-term research interests.
+
+<details>
+<summary><strong>Intelligence, cybersecurity and low-level systems</strong></summary>
 
 | Domain | Research interests |
 | --- | --- |
-| **Crypto & Digital Assets** | Digital-asset markets, exchange infrastructure, market microstructure, liquidity, order books, derivatives, on-chain analytics, custody architecture, settlement and operational risk |
-| **Finance & Financial Engineering** | Financial mathematics, asset pricing, fixed income, derivatives valuation, portfolio theory, accounting integrity, market and credit risk, stress testing and financial infrastructure |
-| **Blockchain & Cryptographic Engineering** | Distributed systems, consensus, transaction semantics, ledger invariants, smart-contract assurance, cryptographic primitives, zero-knowledge proofs, digital identity, privacy and post-quantum migration |
-| **Quantitative Research & Computing** | Probability, statistics, stochastic processes, econometrics, time-series analysis, numerical methods, optimization, Monte Carlo simulation, systematic strategy research, backtesting, model validation and low-latency computing |
-| **Quantum Computing & Quantum Engineering** | Quantum information theory, quantum algorithms, circuit simulation, quantum device physics, control and readout, error correction, fault tolerance, quantum-classical integration and resource estimation |
-
-Cross-disciplinary interests include deterministic financial arithmetic, secure exchange and ledger infrastructure, high-performance numerical computing, hardware acceleration, statistical uncertainty, model risk and cryptographic resilience.
-
-Quantum finance and quantum advantage remain exploratory research subjects. Comparisons require competitive classical baselines, realistic resource assumptions and documented error models. Post-quantum cryptography is a distinct field concerned with cryptographic resilience.
-
-## Advanced engineering & scientific research
-
-### Cybersecurity, intelligence & low-level systems
-
-| Domain | Research interests |
-| --- | --- |
-| **Cybersecurity & Security Engineering** | Secure systems architecture, authorized vulnerability research, application and API security, network and protocol security, cryptographic implementation assurance, threat modeling, incident response and cyber resilience |
 | **Strategic Intelligence & Cyber Threat Intelligence** | CTI, OSINT, intelligence requirements, source evaluation, structured analytical methods, knowledge representation, entity resolution, graph analytics, multi-source correlation, uncertainty and information provenance |
-| **Malware Analysis & Reverse Engineering** | PE and ELF formats, assembly, binary analysis, Windows and Linux internals, memory forensics, static and dynamic analysis, behavioral characterization and sandbox engineering |
+| **Cybersecurity & Security Engineering** | Secure systems architecture, authorized vulnerability research, application and API security, network and protocol security, cryptographic implementation assurance, threat modeling, incident response and cyber resilience |
 | **Defensive Research & Security Tooling** | Detection engineering, threat hunting, YARA, Sigma, forensic utilities, binary parsers, telemetry analysis, benign adversary simulation, isolated test environments and reproducible security evaluation |
+| **Malware Analysis & Reverse Engineering** | PE and ELF formats, assembly, binary analysis, Windows and Linux internals, memory forensics, static and dynamic analysis, behavioral characterization and sandbox engineering |
 | **Operating Systems & Low-Level Computing** | Kernel architecture, processes, memory management, scheduling, concurrency, executable loading, system interfaces, isolation and memory safety |
 | **Critical Infrastructure & Cyber-Physical Security** | Industrial control security, OT resilience, device trust, secure supply chains, fault containment, recovery-oriented engineering and dependable infrastructure |
 
-### Electronics, semiconductors & computing architectures
+</details>
 
-| Domain | Research interests |
-| --- | --- |
-| **Electrical & Electronic Engineering** | Circuit theory, analog and digital electronics, semiconductor devices, power electronics, mixed-signal systems, instrumentation and measurement |
-| **FPGA, ASIC, VLSI & RTL Engineering** | Verilog, SystemVerilog, VHDL, digital logic, RTL architecture, functional and formal verification, synthesis, timing analysis, physical design fundamentals and design-for-test |
-| **Semiconductor Science & Manufacturing** | Device physics, CMOS, process technology, lithography and fabrication fundamentals, packaging, chiplets, yield and reliability engineering |
-| **Computer Architecture & Advanced Computing** | RISC-V, heterogeneous SoCs, memory hierarchies, reconfigurable computing, hardware/software co-design, parallel architectures, photonic and neuromorphic computing |
-| **Embedded Systems & Firmware Engineering** | Microcontrollers, RTOS, embedded Linux, device drivers, real-time constraints, hardware interfaces, resource-constrained systems and dependable firmware |
-| **Hardware Security & Trusted Computing** | Secure boot, firmware integrity, hardware roots of trust, attestation, physically unclonable functions, side-channel resilience and fault tolerance |
-| **RF, Communications & Signal Processing** | Software-defined radio, RF and microwave fundamentals, modulation, spectrum analysis, DSP, image processing, electromagnetic compatibility, sensing and communication resilience |
-| **AI, Machine Learning & High-Performance Computing** | Scientific machine learning, trustworthy AI, model evaluation, data engineering, uncertainty quantification, edge intelligence, graph computing, numerical verification and parallel processing |
-
-## Defense, aerospace & national security technology
-
-Defense and aerospace remain distinct, long-term research directions within my broader engineering agenda. My interests center on high-assurance systems, resilient electronics, interoperability, safety, verification and the protection of critical infrastructure.
+<details>
+<summary><strong>Defense, aerospace, space and resilient infrastructure</strong></summary>
 
 | Domain | Research interests |
 | --- | --- |
@@ -93,7 +60,38 @@ Defense and aerospace remain distinct, long-term research directions within my b
 | **Sensing, Optics & Field Electronics** | Electro-optical and infrared sensing fundamentals, imaging, precision instrumentation, environmental monitoring, edge computing and ruggedized electronics |
 | **National Security & Critical-System Resilience** | Strategic technology analysis, infrastructure protection, information assurance, supply-chain security, systems resilience and technology risk assessment |
 
-## Frontier science & human-machine systems
+</details>
+
+<details>
+<summary><strong>Electronics, semiconductors, embedded systems and AI</strong></summary>
+
+| Domain | Research interests |
+| --- | --- |
+| **Electrical & Electronic Engineering** | Circuit theory, analog and digital electronics, semiconductor devices, power electronics, mixed-signal systems, instrumentation and measurement |
+| **FPGA, ASIC, VLSI & RTL Engineering** | Verilog, SystemVerilog, VHDL, digital logic, RTL architecture, functional and formal verification, synthesis, timing analysis, physical design fundamentals and design-for-test |
+| **Semiconductor Science & Manufacturing** | Device physics, CMOS, process technology, lithography and fabrication fundamentals, packaging, chiplets, yield and reliability engineering |
+| **Computer Architecture & Advanced Computing** | RISC-V, heterogeneous SoCs, memory hierarchies, reconfigurable computing, hardware/software co-design, parallel architectures, photonic and neuromorphic computing |
+| **Embedded Systems & Firmware Engineering** | Microcontrollers, RTOS, embedded Linux, device drivers, real-time constraints, hardware interfaces, resource-constrained systems and dependable firmware |
+| **Hardware Security & Trusted Computing** | Secure boot, firmware integrity, hardware roots of trust, attestation, physically unclonable functions, side-channel resilience and fault tolerance |
+| **RF, Communications & Signal Processing** | Software-defined radio, RF and microwave fundamentals, modulation, spectrum analysis, DSP, image processing, electromagnetic compatibility, sensing and communication resilience |
+| **AI, Machine Learning & High-Performance Computing** | Scientific machine learning, trustworthy AI, model evaluation, data engineering, uncertainty quantification, edge intelligence, graph computing, numerical verification and parallel processing |
+
+</details>
+
+<details>
+<summary><strong>Bitcoin, blockchain, cryptography and computational methods</strong></summary>
+
+| Domain | Research interests |
+| --- | --- |
+| **Bitcoin & Protocol Verification** | Full-node validation, block structure, transaction rules, UTXO consistency, peer-to-peer networking and reproducible tests on local networks |
+| **Blockchain & Cryptographic Engineering** | Distributed systems, consensus, transaction semantics, ledger invariants, smart-contract assurance, cryptographic primitives, zero-knowledge proofs, digital identity, privacy and post-quantum migration |
+| **Quantitative Methods & Scientific Computing** | Probability, statistics, stochastic processes, signal and time-series analysis, numerical methods, optimization, Monte Carlo simulation, model validation and high-performance computing |
+| **Quantum Computing & Quantum Engineering** | Quantum information theory, quantum algorithms, circuit simulation, quantum device physics, control and readout, error correction, fault tolerance, quantum-classical integration and resource estimation |
+
+</details>
+
+<details>
+<summary><strong>Mathematics, physics, quantum hardware and human–machine systems</strong></summary>
 
 | Domain | Research interests |
 | --- | --- |
@@ -106,66 +104,49 @@ Defense and aerospace remain distinct, long-term research directions within my b
 | **Scientific Instrumentation & Metrology** | Precision measurement, calibration, sensor interfaces, data acquisition, uncertainty analysis, instrumentation electronics and experimental reproducibility |
 | **High-Assurance & Frontier Computing** | Formal methods, model checking, deterministic execution, confidential computing, dependable architectures, trustworthy AI and emerging computing paradigms |
 
-## Technical development stack
+</details>
 
-These are learning and development toolchains. Proficiency and research maturity vary across disciplines.
+<details>
+<summary><strong>Tools and methods under study</strong></summary>
 
 | Layer | Languages, tools & methods |
 | --- | --- |
-| Quantitative & scientific computing | Python, NumPy, pandas, SciPy, statistical modeling, decimal and fixed-point arithmetic, numerical simulation |
-| Blockchain & cryptography | Bitcoin and Ethereum protocol study, Solidity, local test networks, cryptographic libraries, test vectors |
-| Systems programming | C, C++, Rust, Python, Bash, assembly fundamentals |
-| Digital hardware | Verilog, SystemVerilog, VHDL, RTL simulation, synthesis, timing analysis, formal verification |
-| Embedded & electronics | Embedded Linux, RTOS, GDB, SPI, I2C, UART, JTAG, SWD, laboratory instrumentation |
 | Security & reverse engineering | Isolated laboratories, packet analysis, debugging, static and dynamic analysis, digital forensics, YARA, Sigma |
 | Data & intelligence | SQL, JSON, HTTP APIs, relational and graph modeling, statistical analysis, data provenance |
-| Quantum computing | Python-based quantum simulation, Qiskit, Cirq, circuit modeling, noise analysis |
+| Systems programming | C, C++, Rust, Python, Bash, assembly fundamentals |
 | Infrastructure & engineering | Linux, Git, virtualization, containers, automated testing, observability and reproducible builds |
+| Blockchain & cryptography | Bitcoin and Ethereum protocol study, Solidity, local test networks, cryptographic libraries, test vectors |
+| Scientific computing | Python, NumPy, pandas, SciPy, statistical modeling, decimal and fixed-point arithmetic, numerical simulation |
+| Digital hardware | Verilog, SystemVerilog, VHDL, RTL simulation, synthesis, timing analysis, formal verification |
+| Embedded & electronics | Embedded Linux, RTOS, GDB, SPI, I2C, UART, JTAG, SWD, laboratory instrumentation |
+| Quantum computing | Python-based quantum simulation, Qiskit, Cirq, circuit modeling, noise analysis |
 | Mathematics & physical modeling | Linear algebra, probability, statistics, numerical analysis, optimization, DSP and uncertainty analysis |
 
-## Research methodology
+</details>
 
-**First principles → Requirements → Architecture → Implementation → Verification → Measurement → Evidence**
+<details>
+<summary><strong>Further technical reading</strong></summary>
 
-My research approach emphasizes explicit assumptions, mathematical derivation, inspectable implementations, independent reference checks, reproducible experiments and documented limitations.
+- [Bitcoin protocol](https://developer.bitcoin.org/devguide/block_chain.html) · [Ethereum developer documentation](https://ethereum.org/en/developers/docs/)
+- [NIST systems security engineering](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final) · [NIST secure software development](https://csrc.nist.gov/pubs/sp/800/218/final)
+- [MITRE ATT&CK](https://attack.mitre.org/) · [MITRE EMB3D](https://emb3d.mitre.org/)
+- [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/) · [DARPA Defense Sciences Office](https://www.darpa.mil/about/offices/dso)
+- [MIT OpenCourseWare](https://ocw.mit.edu/) · [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en) · [NIST post-quantum cryptography](https://csrc.nist.gov/projects/post-quantum-cryptography)
 
-- **Scientific rigor:** falsifiable hypotheses, appropriate baselines, uncertainty analysis and transparent reporting of negative results.
-- **Engineering rigor:** traceable requirements, design trade-offs, trust boundaries, functional verification, failure analysis and measurable performance.
-- **Financial research:** data provenance, chronological validation where applicable, leakage prevention, transaction-cost assumptions and model-risk assessment.
-- **Security research:** authorization, isolated environments, responsible disclosure, defensive validation and evidence integrity.
-- **Critical systems:** safety-by-design, human oversight, fault containment, recovery, reliability and independent verification.
+</details>
 
-I distinguish exploratory research, prototypes, validated experiments and production-ready engineering. Technical credibility is established through evidence rather than titles, speculative claims or institutional names.
+## Public sources
 
-## Ravenscroft Industries
+| Source | Question it helps me ask |
+| --- | --- |
+| [CIA · Psychology of Intelligence Analysis, chapter 8](https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf#page=123) | Which observation would distinguish the competing explanations? |
+| [FBI · IC3 advisory on impersonation](https://www.ic3.gov/PSA/2025/PSA250515) | How can I verify the sender through an independent channel? |
+| [NSA and partners · Event logging and threat detection](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3880942/nsa-joins-allies-in-releasing-best-practices-for-event-logging/) | Can I trace both alerts to the original record and check its integrity? |
 
-My long-term ambition is to advance science and engineering through independent research, technological innovation and international collaboration, and to establish Ravenscroft Industries as a multidisciplinary technology company.
+These links identify public sources for independent study. They imply no affiliation, endorsement or security clearance.
 
-Its envisioned research direction spans trustworthy financial infrastructure, advanced computing, semiconductor science, secure intelligence systems, cybersecurity, aerospace and defense technology, and emerging engineering disciplines.
+## Research conduct
 
-The vision is to move beyond contributing to existing industries by developing transformative technologies that challenge conventional boundaries and help shape the next era of scientific, industrial and technological progress.
+I limit security testing to systems I own or have explicit permission to assess. I use synthetic examples for public case studies and keep personal and operational data private. My work on autonomous systems is limited to non-weaponized research, safety and human oversight.
 
-Ravenscroft Industries is currently an independent research initiative. Company formation and commercial operations remain future objectives.
-
-## Professional direction & research conduct
-
-My professional orientation is toward the United States and the international research and technology ecosystem. I welcome intellectual exchange with researchers, engineers, quantitative professionals, entrepreneurs and institutions working at the frontiers of science and technology.
-
-Public financial research is educational and experimental. It does not represent investment advice or verified trading performance. Security research is limited to owned systems, explicitly authorized assessments and controlled laboratories. Aerospace, defense, autonomy and human-machine research prioritize lawful work, non-weaponized experimentation, safety, privacy and responsible publication.
-
-This profile makes no claim of institutional affiliation, professional certification, military or intelligence service, security clearance, restricted-program eligibility or demonstrated commercial readiness.
-
-## Selected technical references
-
-- [MIT OpenCourseWare](https://ocw.mit.edu/), [Federal Reserve Economic Data (FRED)](https://fred.stlouisfed.org/)
-- [Bitcoin Developer Documentation](https://developer.bitcoin.org/), [Ethereum Developer Documentation](https://ethereum.org/en/developers/docs/)
-- [NIST Post-Quantum Cryptography](https://csrc.nist.gov/projects/post-quantum-cryptography), [IBM Quantum Learning](https://learning.quantum.ibm.com/)
-- [NIST Systems Security Engineering](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final), [NIST Secure Software Development Framework](https://csrc.nist.gov/pubs/sp/800/218/final)
-- [MITRE ATT&CK](https://attack.mitre.org/), [MITRE EMB3D](https://emb3d.mitre.org/)
-- [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/), [DARPA Defense Sciences Office](https://www.darpa.mil/about/offices/dso), [DARPA JUMP 2.0](https://www.darpa.mil/research/programs/jump)
-
-These are public learning and research references, not claims of affiliation or compliance.
-
-## Repository guidance
-
-See the [contribution workflow](CONTRIBUTING.md) and [security reporting policy](SECURITY.md).
+[GitLab](https://gitlab.com/ravenscroftzero) · [Contribution guide](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/SECURITY.md)
