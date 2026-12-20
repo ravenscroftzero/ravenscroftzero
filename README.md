@@ -1,42 +1,27 @@
-# Adrian Marshall Ravenscroft
+<h1 align="center">Adrian Marshall Ravenscroft</h1>
 
-**Intelligence Analysis · Defensive Cybersecurity · Defense Systems Engineering**
-
-**When do two warnings count as independent evidence?** Two reports can agree because they share a source. Two sensors can agree because they share a fault. I study how intelligence analysts and security engineers can spot a common cause before they act on a warning.
-
-[Vision](#ravenscroft-industries) · [Research and code](#research-and-code) · [Research interests](#research-interests) · [Public sources](#public-sources)
+<p align="center">
+  <strong>Intelligence Analysis · Defensive Cybersecurity · Defense Systems Engineering</strong>
+</p>
 
 ## Ravenscroft Industries
 
-**Ravenscroft Industries** is an independent research and engineering initiative I pursue in my spare time. My long-term goal is to grow it into a technology company that builds secure software, embedded electronics and sensing systems for defense, aerospace and critical infrastructure.
+**My vision is to build systems that help people recognize threats, judge the evidence and act under pressure.**
 
-Imagine a sensor that stops reporting while its display still shows zero. How can an operator distinguish a measured zero from a missing reading? I want to build systems that preserve this distinction at every step, from the sensor and its firmware to the analysis software and the operator’s display.
+An analyst should be able to trace a warning to its source. A defender should know how far a compromise has spread. An operator should recognize a failed sensor even when its last reading looks normal.
 
-## Research and code
+I’m building **Ravenscroft Industries** in my spare time as an independent research and engineering initiative. My ambition is to grow it into a technology company specializing in secure computing, sensing and communications for defense, aerospace and critical infrastructure.
 
-| Work | What you can inspect |
-| --- | --- |
-| [Two alerts, one source](#two-alerts-one-source) | A fictional protective intelligence assessment that separates evidence of a request from authority to act on it. |
-| [Repository checks](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/scripts/check_repo_policy.py) | A Python check for missing documents, unsafe filenames and text errors, with [five tests](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/tests/test_repo_policy.py). A [separate workflow job](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/.github/workflows/repository-baseline.yml) scans Git history for secrets. |
-| [AUREX](https://github.com/ravenscroftzero/AUREX) | A research plan for reliable computation and verifiable AI. The first proposed experiment asks which test cases expose a sign error in a two-term dot product. |
+## Operating principles
 
-## Two alerts, one source
-
-*Fictional case study in protective intelligence and cyber threat analysis*
-
-A message in an executive’s name asks staff to bypass the usual approval process and share a private guest list. Two security dashboards flag it.
-
-**Evidence** — Both alerts point to message `M-17` in the same mail log. The display name matches the executive’s name. The log alone cannot establish who sent the message.
-
-**Assessment** — The executive may have sent the request. Someone may also have impersonated the executive or used a compromised account. A second alert adds no independent confirmation of the sender’s identity.
-
-**Decision** — Withhold the list and contact the executive through a previously verified number. A denial warrants incident review. If the executive confirms the request, the team still needs to verify the recipient’s authorization.
+- **Verify the source.** Trace each claim back to the original observation. Check whether corroborating reports are genuinely independent.
+- **Challenge the assessment.** State the strongest alternative explanation and identify the evidence that would change the decision.
+- **Design for failure.** Define what the system must protect, how it should degrade and how a person can safely regain control.
+- **Protect sensitive information.** Collect only what the decision requires. Keep personal data and operational details out of public work.
 
 ## Research interests
 
-My main interests are **strategic and protective intelligence**, **cyber threat intelligence (CTI)** and **the security of defense and aerospace systems**. I’m interested in how open-source intelligence (OSINT), digital forensics and quantitative methods can help analysts compare explanations and measure uncertainty.
-
-The questions below describe what I want to investigate. Expand a section to explore the individual disciplines.
+I study **strategic and protective intelligence**, **cyber threat intelligence (CTI)** and **defense systems engineering**. My technical interests span open-source intelligence (OSINT), digital forensics, embedded hardware, signal processing and AI. Across these fields, I use quantitative methods to examine uncertainty and test assumptions.
 
 <details>
 <summary><strong>Intelligence, cybersecurity and low-level systems</strong></summary>
@@ -131,6 +116,19 @@ The questions below describe what I want to investigate. Expand a section to exp
 </details>
 
 <details>
+<summary><strong>Public sources on intelligence analysis and cybersecurity</strong></summary>
+
+| Source | Question it helps me ask |
+| --- | --- |
+| [CIA · Psychology of Intelligence Analysis, chapter 8](https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf#page=123) | Which observation would distinguish the competing explanations? |
+| [FBI · IC3 advisory on impersonation](https://www.ic3.gov/PSA/2025/PSA250515) | How can I verify the sender through an independent channel? |
+| [NSA and partners · Event logging and threat detection](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3880942/nsa-joins-allies-in-releasing-best-practices-for-event-logging/) | Can a defender trace an alert to the original event and verify the integrity of the log? |
+
+These links identify public sources for independent study. They imply no affiliation, endorsement or security clearance.
+
+</details>
+
+<details>
 <summary><strong>Further technical reading</strong></summary>
 
 - [Bitcoin protocol](https://developer.bitcoin.org/devguide/block_chain.html) · [Ethereum developer documentation](https://ethereum.org/en/developers/docs/)
@@ -141,18 +139,8 @@ The questions below describe what I want to investigate. Expand a section to exp
 
 </details>
 
-## Public sources
+---
 
-| Source | Question it helps me ask |
-| --- | --- |
-| [CIA · Psychology of Intelligence Analysis, chapter 8](https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf#page=123) | Which observation would distinguish the competing explanations? |
-| [FBI · IC3 advisory on impersonation](https://www.ic3.gov/PSA/2025/PSA250515) | How can I verify the sender through an independent channel? |
-| [NSA and partners · Event logging and threat detection](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3880942/nsa-joins-allies-in-releasing-best-practices-for-event-logging/) | Can I trace both alerts to the original record and check its integrity? |
-
-These links identify public sources for independent study. They imply no affiliation, endorsement or security clearance.
-
-## Research conduct
-
-I limit security testing to systems I own or have explicit permission to assess. I use synthetic examples for public case studies and keep personal and operational data private. My work on autonomous systems is limited to non-weaponized research, safety and human oversight.
+I limit security testing to systems I own or have explicit permission to assess. My research on autonomous systems focuses on safety, human oversight and non-weaponized applications.
 
 [GitLab](https://gitlab.com/ravenscroftzero) · [Contribution guide](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/SECURITY.md)
