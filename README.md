@@ -2,107 +2,113 @@
 
 **Intelligence Analysis · Defensive Cybersecurity · Defense Systems Engineering**
 
-I study how analysts assess threats to people and critical systems. One question guides my research. **When two reports agree, do they provide independent evidence?**
+**When do two warnings count as independent evidence?** Two reports can agree because they share a source. Two sensors can agree because they share a fault. I study how intelligence analysts and security engineers can spot a common cause before they act on a warning.
 
-[Research and code](#research-and-code) · [Research interests](#research-interests) · [Public sources](#public-sources)
+[Vision](#ravenscroft-industries) · [Research and code](#research-and-code) · [Research interests](#research-interests) · [Public sources](#public-sources)
 
-**[Ravenscroft Industries](https://gitlab.com/ravenscroft-industries/public/about)** · Independent research initiative, currently on hold.
+## Ravenscroft Industries
 
-## Two alerts, one source
+**Ravenscroft Industries** is an independent research and engineering initiative I pursue in my spare time. My long-term goal is to grow it into a technology company that builds secure software, embedded electronics and sensing systems for defense, aerospace and critical infrastructure.
 
-*Fictional exercise in protective intelligence and cyber threat analysis*
-
-A message in an executive’s name asks staff to bypass the usual approval process and send a private guest list. Two dashboards flag the request.
-
-| Finding | Assessment |
-| --- | --- |
-| Both alerts point to message `M-17` in the same mail log. | One message generated two alerts. Neither alert independently verifies who sent it. |
-| The sender’s name matches the executive’s. | A genuine request, an impersonation attempt and misuse of a real account all remain plausible. |
-
-**Decision** — Withhold the list and contact the executive using a previously verified number. A denial warrants incident review. A confirmation still leaves one question open. Is the recipient authorized to receive the list?
+Imagine a sensor that stops reporting while its display still shows zero. How can an operator distinguish a measured zero from a missing reading? I want to build systems that preserve this distinction at every step, from the sensor and its firmware to the analysis software and the operator’s display.
 
 ## Research and code
 
-- **[Repository checks](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/scripts/check_repo_policy.py)** · A Python check for missing documents, unsafe filenames and text errors. The [tests](https://github.com/ravenscroftzero/ravenscroftzero/tree/main/tests) show which failures the check can detect. A [separate workflow job](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/.github/workflows/repository-baseline.yml) scans Git history for secrets.
-- **[AUREX](https://github.com/ravenscroftzero/AUREX)** · Research plan for reliable computation and verifiable AI. The first proposed experiment asks which test cases catch a sign error in a two-term dot product.
+| Work | What you can inspect |
+| --- | --- |
+| [Two alerts, one source](#two-alerts-one-source) | A fictional protective intelligence assessment that separates evidence of a request from authority to act on it. |
+| [Repository checks](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/scripts/check_repo_policy.py) | A Python check for missing documents, unsafe filenames and text errors, with [five tests](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/tests/test_repo_policy.py). A [separate workflow job](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/.github/workflows/repository-baseline.yml) scans Git history for secrets. |
+| [AUREX](https://github.com/ravenscroftzero/AUREX) | A research plan for reliable computation and verifiable AI. The first proposed experiment asks which test cases expose a sign error in a two-term dot product. |
+
+## Two alerts, one source
+
+*Fictional case study in protective intelligence and cyber threat analysis*
+
+A message in an executive’s name asks staff to bypass the usual approval process and share a private guest list. Two security dashboards flag it.
+
+**Evidence** — Both alerts point to message `M-17` in the same mail log. The display name matches the executive’s name. The log alone cannot establish who sent the message.
+
+**Assessment** — The executive may have sent the request. Someone may also have impersonated the executive or used a compromised account. A second alert adds no independent confirmation of the sender’s identity.
+
+**Decision** — Withhold the list and contact the executive through a previously verified number. A denial warrants incident review. If the executive confirms the request, the team still needs to verify the recipient’s authorization.
 
 ## Research interests
 
-My priorities are **strategic and protective intelligence**, **cyber threat intelligence** and **the security of defense and aerospace systems**. I study how analysts evaluate open sources, how defenders preserve reliable logs and how engineers test systems that people depend on.
+My main interests are **strategic and protective intelligence**, **cyber threat intelligence (CTI)** and **the security of defense and aerospace systems**. I’m interested in how open-source intelligence (OSINT), digital forensics and quantitative methods can help analysts compare explanations and measure uncertainty.
 
-The sections below describe my learning goals and longer-term research interests.
+The questions below describe what I want to investigate. Expand a section to explore the individual disciplines.
 
 <details>
 <summary><strong>Intelligence, cybersecurity and low-level systems</strong></summary>
 
-| Domain | Research interests |
+| Discipline | Research question |
 | --- | --- |
-| **Strategic Intelligence & Cyber Threat Intelligence** | CTI, OSINT, intelligence requirements, source evaluation, structured analytical methods, knowledge representation, entity resolution, graph analytics, multi-source correlation, uncertainty and information provenance |
-| **Cybersecurity & Security Engineering** | Secure systems architecture, authorized vulnerability research, application and API security, network and protocol security, cryptographic implementation assurance, threat modeling, incident response and cyber resilience |
-| **Defensive Research & Security Tooling** | Detection engineering, threat hunting, YARA, Sigma, forensic utilities, binary parsers, telemetry analysis, benign adversary simulation, isolated test environments and reproducible security evaluation |
-| **Malware Analysis & Reverse Engineering** | PE and ELF formats, assembly, binary analysis, Windows and Linux internals, memory forensics, static and dynamic analysis, behavioral characterization and sandbox engineering |
-| **Operating Systems & Low-Level Computing** | Kernel architecture, processes, memory management, scheduling, concurrency, executable loading, system interfaces, isolation and memory safety |
-| **Critical Infrastructure & Cyber-Physical Security** | Industrial control security, OT resilience, device trust, secure supply chains, fault containment, recovery-oriented engineering and dependable infrastructure |
+| **Strategic Intelligence & Cyber Threat Intelligence** | How can an analyst tell whether several open-source reports independently corroborate a cyber threat or repeat the same account? |
+| **Cybersecurity & Security Engineering** | Which events should an application log so a defender can review an access decision without collecting unnecessary personal data? |
+| **Defensive Research & Security Tooling** | How often does a detection rule flag ordinary activity, and which benign examples explain those false alarms? |
+| **Malware Analysis & Reverse Engineering** | Which behaviors can a responder establish from an executable’s structure, and which require observations in an isolated lab? |
+| **Operating Systems & Low-Level Computing** | How do memory protection and process isolation limit the effects of a software fault? |
+| **Critical Infrastructure & Cyber-Physical Security** | Can an industrial controller recover safely when a trusted sensor starts returning stale values? |
 
 </details>
 
 <details>
 <summary><strong>Defense, aerospace, space and resilient infrastructure</strong></summary>
 
-| Domain | Research interests |
+| Discipline | Research question |
 | --- | --- |
-| **Defense Technology & Mission-System Assurance** | Defense electronics, systems architecture, secure interoperability, requirements engineering, safety-critical subsystem isolation, reliability, independent safeguards and verification and validation |
-| **C4ISR & Secure Information Systems** | Command, control, communications, computers, intelligence, surveillance and reconnaissance architecture studies, information integrity, secure interfaces, resilient communications and human oversight |
-| **Soldier Modernization & Dismounted Soldier Systems** | Wearable computing, human factors, physiological monitoring, protective textiles, ergonomics, secure device integration, power management and field-system reliability |
-| **Aerospace & Aviation Systems** | Avionics assurance, flight-computing fundamentals, aerospace electronics, propulsion science fundamentals, navigation integrity, simulation and safety-critical engineering |
-| **Space Systems & Satellite Engineering** | Spacecraft computing, satellite communications, telemetry, ground-segment security, radiation effects, dependable onboard computing, fault detection and recovery |
-| **Robotics & Autonomous Systems** | Non-weaponized aerial, terrestrial and maritime platforms, sensor fusion, autonomy safety, simulation, secure telemetry, navigation integrity and hardware-in-the-loop verification |
-| **Sensing, Optics & Field Electronics** | Electro-optical and infrared sensing fundamentals, imaging, precision instrumentation, environmental monitoring, edge computing and ruggedized electronics |
-| **National Security & Critical-System Resilience** | Strategic technology analysis, infrastructure protection, information assurance, supply-chain security, systems resilience and technology risk assessment |
+| **Defense Technology & Mission-System Assurance** | How can engineers demonstrate that a fault in one subsystem stays contained when several components share resources? |
+| **C4ISR & Secure Information Systems** | Can a recipient trace a report back to its source after different systems have translated and combined it? |
+| **Soldier Modernization & Dismounted Soldier Systems** | How do battery life, heat and ergonomics affect the reliability of wearable electronics during prolonged use? |
+| **Aerospace & Aviation Systems** | How should an avionics display communicate the age and reliability of a navigation estimate? |
+| **Space Systems & Satellite Engineering** | How can satellite telemetry help an engineer distinguish an onboard fault from a gap in the communications link? |
+| **Robotics & Autonomous Systems** | When sensors disagree, how should an autonomous platform indicate uncertainty and return control to a human operator? |
+| **Sensing, Optics & Field Electronics** | How do temperature and stray light affect the calibration of a field instrument? |
+| **National Security & Critical-System Resilience** | Which shared dependencies could cause two apparently independent infrastructure services to fail together? |
 
 </details>
 
 <details>
 <summary><strong>Electronics, semiconductors, embedded systems and AI</strong></summary>
 
-| Domain | Research interests |
+| Discipline | Research question |
 | --- | --- |
-| **Electrical & Electronic Engineering** | Circuit theory, analog and digital electronics, semiconductor devices, power electronics, mixed-signal systems, instrumentation and measurement |
-| **FPGA, ASIC, VLSI & RTL Engineering** | Verilog, SystemVerilog, VHDL, digital logic, RTL architecture, functional and formal verification, synthesis, timing analysis, physical design fundamentals and design-for-test |
-| **Semiconductor Science & Manufacturing** | Device physics, CMOS, process technology, lithography and fabrication fundamentals, packaging, chiplets, yield and reliability engineering |
-| **Computer Architecture & Advanced Computing** | RISC-V, heterogeneous SoCs, memory hierarchies, reconfigurable computing, hardware/software co-design, parallel architectures, photonic and neuromorphic computing |
-| **Embedded Systems & Firmware Engineering** | Microcontrollers, RTOS, embedded Linux, device drivers, real-time constraints, hardware interfaces, resource-constrained systems and dependable firmware |
-| **Hardware Security & Trusted Computing** | Secure boot, firmware integrity, hardware roots of trust, attestation, physically unclonable functions, side-channel resilience and fault tolerance |
-| **RF, Communications & Signal Processing** | Software-defined radio, RF and microwave fundamentals, modulation, spectrum analysis, DSP, image processing, electromagnetic compatibility, sensing and communication resilience |
-| **AI, Machine Learning & High-Performance Computing** | Scientific machine learning, trustworthy AI, model evaluation, data engineering, uncertainty quantification, edge intelligence, graph computing, numerical verification and parallel processing |
+| **Electrical & Electronic Engineering** | How much of the variation in a measurement comes from the signal, the analog circuit or the converter? |
+| **FPGA, ASIC, VLSI & RTL Engineering** | Which timing and reset assumptions can be checked in RTL simulation, and which require measurements on hardware? |
+| **Semiconductor Science & Manufacturing** | How do process variation, packaging and temperature affect the reliability of a chip? |
+| **Computer Architecture & Advanced Computing** | When does moving data between memory and a processor cost more energy than performing the calculation? |
+| **Embedded Systems & Firmware Engineering** | Can a device recover to a known working state after a power failure interrupts a firmware update? |
+| **Hardware Security & Trusted Computing** | What can a measured boot record establish about the software that started a device, and where does that evidence end? |
+| **RF, Communications & Signal Processing** | How do sampling, filtering and interference affect what can be inferred from a radio signal or an image? |
+| **AI, Machine Learning & High-Performance Computing** | When a sensor degrades, does an AI model still outperform a simpler baseline, and is its confidence justified? |
 
 </details>
 
 <details>
 <summary><strong>Bitcoin, blockchain, cryptography and computational methods</strong></summary>
 
-| Domain | Research interests |
+| Discipline | Research question |
 | --- | --- |
-| **Bitcoin & Protocol Verification** | Full-node validation, block structure, transaction rules, UTXO consistency, peer-to-peer networking and reproducible tests on local networks |
-| **Blockchain & Cryptographic Engineering** | Distributed systems, consensus, transaction semantics, ledger invariants, smart-contract assurance, cryptographic primitives, zero-knowledge proofs, digital identity, privacy and post-quantum migration |
-| **Quantitative Methods & Scientific Computing** | Probability, statistics, stochastic processes, signal and time-series analysis, numerical methods, optimization, Monte Carlo simulation, model validation and high-performance computing |
-| **Quantum Computing & Quantum Engineering** | Quantum information theory, quantum algorithms, circuit simulation, quantum device physics, control and readout, error correction, fault tolerance, quantum-classical integration and resource estimation |
+| **Bitcoin & Protocol Verification** | Do independent Bitcoin implementations reach the same validation decision on a fixed set of local test cases? |
+| **Blockchain & Cryptographic Engineering** | Can a reviewer reproduce a blockchain state transition from the same inputs and verify the result against published test vectors? |
+| **Quantitative Methods & Scientific Computing** | How do rounding, evaluation order and measurement uncertainty affect the conclusion drawn from a computation? |
+| **Quantum Computing & Quantum Engineering** | How does a quantum circuit compare with a classical baseline when both must meet the same accuracy target? |
 
 </details>
 
 <details>
 <summary><strong>Mathematics, physics, quantum hardware and human–machine systems</strong></summary>
 
-| Domain | Research interests |
+| Discipline | Research question |
 | --- | --- |
-| **Mathematics & Theoretical Foundations** | Linear algebra, calculus, differential equations, discrete mathematics, probability, optimization, information theory and computational complexity |
-| **Physics & Applied Science** | Classical and quantum mechanics, electromagnetism, thermodynamics, solid-state physics, optics, statistical physics and measurement science |
-| **Quantum Hardware & Information Science** | Superconducting qubits, trapped ions, neutral atoms, photonic and spin-based architectures, coherence, noise, quantum control, readout, metrology and error-correction simulation |
-| **Materials Science & Advanced Manufacturing** | Semiconductor materials, integrated photonics, nanomaterials, smart textiles, functional composites, chemistry fundamentals and material characterization |
-| **Human Augmentation & Wearable Computing** | Human-machine interfaces, assistive exoskeletons, augmented reality, non-invasive neurotechnology, wearable sensors and human-centered engineering |
-| **Biomedical Engineering & Biosignal Computing** | Physiological signals, biosensing, signal processing, sensor calibration, non-invasive monitoring, privacy, human factors and safety |
-| **Scientific Instrumentation & Metrology** | Precision measurement, calibration, sensor interfaces, data acquisition, uncertainty analysis, instrumentation electronics and experimental reproducibility |
-| **High-Assurance & Frontier Computing** | Formal methods, model checking, deterministic execution, confidential computing, dependable architectures, trustworthy AI and emerging computing paradigms |
+| **Mathematics & Theoretical Foundations** | Which assumptions does a model rely on, and how sensitive is its conclusion to small changes in the inputs? |
+| **Physics & Applied Science** | Can a physical model predict the drift of an electronic measurement as temperature changes? |
+| **Quantum Hardware & Information Science** | How do noise and readout errors affect the repeatability of a quantum measurement? |
+| **Materials Science & Advanced Manufacturing** | How do repeated bending and thermal cycles affect conductive materials used in wearable electronics? |
+| **Human Augmentation & Wearable Computing** | Which interface cues help a person recognize an unreliable reading without distracting them from the task? |
+| **Biomedical Engineering & Biosignal Computing** | How can a wearable distinguish motion artifacts from changes in a physiological signal while minimizing the data it retains? |
+| **Scientific Instrumentation & Metrology** | Can a second laboratory reproduce a measurement using the documented calibration procedure and uncertainty budget? |
+| **High-Assurance & Frontier Computing** | Which safety properties can formal verification establish, and which assumptions still require physical testing? |
 
 </details>
 
