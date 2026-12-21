@@ -1,37 +1,33 @@
 <h1 align="center">Adrian Marshall Ravenscroft</h1>
 
 <p align="center">
-  <strong>Defensive Cybersecurity · Intelligence Analysis · Defense Systems Engineering</strong>
+  <strong>Cyber Threat Intelligence · Dark Web Research · Defense Systems Engineering</strong>
 </p>
 
 ## Ravenscroft Industries
 
-> **Verify the claim. Protect the source.**
+My vision for **[Ravenscroft Industries](https://gitlab.com/ravenscroft-industries/public/about)** is to build technology that helps people make critical decisions when the evidence is incomplete or deliberately misleading.
 
-My vision is to build systems that let defenders assess a threat and act under pressure while protecting the identity of the person who raised the alarm.
+I continue to develop this independent research initiative in my spare time, now at a more measured pace. My long-term goal is to build a company specializing in secure computing, sensing and communications for defense, aerospace and critical infrastructure.
 
-**Ravenscroft Industries** is an independent research and engineering initiative I pursue in my spare time. My ambition is to grow it into a technology company building secure computing, sensing and communications systems for defense, aerospace and critical infrastructure.
+## Intelligence research
 
-## Cybersecurity manifesto
+I study how breach claims circulate through **pseudonymous communities on the dark web**. A claim can appear under several aliases, pass through multiple reports and still trace back to a single unverified post.
 
-- **Respect anonymity.** Ask what the evidence can establish before asking for a name.
-- **Trace the evidence.** A hundred mirrors of the same post still count as one source. Look for independent confirmation.
-- **Log with restraint.** Each log field needs a purpose, an access policy and a retention limit.
-- **Plan for compromise.** Limit what one compromised account can reach. Test whether recovery still works when a trusted component fails.
-- **Make uncertainty visible.** Separate observation from inference. State what would change the assessment.
+A recent publication date can make an old disclosure look like a fresh intrusion. I’m interested in how analysts distinguish when the data was created, when a compromise may have occurred and when the claim first appeared.
+
+The decision I care about is when the evidence warrants a warning and how to share it without exposing a confidential source.
 
 ## Research interests
 
-I study **cyber threat intelligence (CTI)**, **strategic and protective intelligence** and **privacy engineering**. I’m particularly interested in how analysts assess the credibility of pseudonymous reports using digital forensics and open-source intelligence (OSINT).
-
-My engineering interests extend from firmware and embedded hardware to signal processing, AI and the reliability of defense systems.
+My primary fields of study are **defensive cybersecurity**, digital forensics, strategic and protective intelligence, open-source intelligence (OSINT) and privacy engineering. I also study how embedded hardware, signal processing and AI affect the reliability of defense systems.
 
 <details>
 <summary><strong>Intelligence, cybersecurity and low-level systems</strong></summary>
 
 | Discipline | Research question |
 | --- | --- |
-| **Strategic Intelligence & Cyber Threat Intelligence** | How can an analyst assess a claim from an anonymous forum without exposing the person who reported it? |
+| **Strategic Intelligence & Cyber Threat Intelligence** | When several reports cite different aliases, what evidence would establish that their sources are independent? |
 | **Cybersecurity & Security Engineering** | How can a messaging system minimize the metadata it retains while preserving enough evidence to investigate abuse? |
 | **Defensive Research & Security Tooling** | How often does a detection rule flag ordinary activity, and which benign examples explain those false alarms? |
 | **Malware Analysis & Reverse Engineering** | Which behaviors can a responder establish from an executable’s structure, and which require observations in an isolated lab? |
@@ -123,6 +119,8 @@ My engineering interests extend from firmware and embedded hardware to signal pr
 
 | Source | Question it helps me ask |
 | --- | --- |
+| [UK PHIA · Common Analytical Standards](https://www.gov.uk/government/publications/phia-common-analytical-standards/phia-common-analytical-standards) | How do source reliability, age and possible deception affect confidence in a judgment? |
+| [NIST · Cyber Threat Information Sharing](https://csrc.nist.gov/pubs/sp/800/150/final) | Which details can defenders share while protecting the people behind a report? |
 | [CIA · Psychology of Intelligence Analysis, chapter 8](https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf#page=123) | Which observation would distinguish the competing explanations? |
 | [FBI · IC3 advisory on impersonation](https://www.ic3.gov/PSA/2025/PSA250515) | How can I verify the sender through an independent channel? |
 | [NSA and partners · Event logging and threat detection](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3880942/nsa-joins-allies-in-releasing-best-practices-for-event-logging/) | Can a defender trace an alert to the original event and verify the integrity of the log? |
