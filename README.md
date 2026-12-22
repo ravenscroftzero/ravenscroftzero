@@ -4,17 +4,43 @@
   <strong>Cyber Threat Intelligence · Dark Web Research · Defense Systems Engineering</strong>
 </p>
 
-## Intelligence research
+I study how software can help analysts verify breach claims circulating through pseudonymous communities on the dark web. My engineering focus is **source provenance** — keeping the path from an original observation to an analyst’s conclusion intact as evidence moves between systems.
 
-I study how breach claims circulate through **pseudonymous communities on the dark web**. A claim can appear under several aliases, pass through multiple reports and still trace back to a single unverified post.
+[Python example](#three-reports-one-source) · [AUREX](https://github.com/ravenscroftzero/AUREX) · [Research questions](#research-questions) · [GitLab](https://gitlab.com/ravenscroftzero)
 
-A recent publication date can make an old disclosure look like a fresh intrusion. I’m interested in how analysts distinguish when the data was created, when a compromise may have occurred and when the claim first appeared.
+## Three reports, one source
 
-The decision I care about is when the evidence warrants a warning and how to share it without exposing a confidential source.
+A forum post appears on Monday. A bulletin quotes it on Tuesday. A second analyst cites the bulletin on Friday. A dashboard counting publications shows three reports and a fresh timestamp. **How many independent observations support the claim?**
 
-## Research interests
+Here’s a small Python 3 test using synthetic records. Each entry points to its immediate source. An empty tuple marks a documented origin. A missing entry means the trail is incomplete.
 
-My primary fields of study are **defensive cybersecurity**, digital forensics, strategic and protective intelligence, open-source intelligence (OSINT) and privacy engineering. I also study how embedded hardware, signal processing and AI affect the reliability of defense systems.
+```python
+sources = {"post": (), "bulletin": ("post",), "brief": ("bulletin",)}
+
+def origins(report, path=()):
+    if report in path:
+        raise ValueError("Circular citation")
+    parents = sources[report]  # Unknown sources raise KeyError.
+    if not parents:
+        return {report}
+    return set().union(*(origins(p, path + (report,)) for p in parents))
+
+roots = set().union(*(origins(r) for r in sources))
+assert roots == {"post"}
+print(len(sources), "reports,", len(roots), "documented origin")
+```
+
+**Analyst’s assessment** — All three reports lead to one post. The breach remains unverified. Friday dates the brief. The time of any intrusion is still unknown.
+
+The code follows recorded citations. Two distinct origins could still rely on the same undisclosed source. An automated analyst should surface that uncertainty before recommending an alert.
+
+## Engineering work
+
+[**AUREX**](https://github.com/ravenscroftzero/AUREX) explores how to check computations used by software agents. The public project brief defines a first experiment with a two-term dot product, independently calculated reference values, and a deliberately introduced error. Implementation and results are pending.
+
+## Research questions
+
+I use the same question across intelligence analysis, embedded systems and defense engineering. **What evidence would change the decision?**
 
 <details>
 <summary><strong>Intelligence, cybersecurity and low-level systems</strong></summary>
