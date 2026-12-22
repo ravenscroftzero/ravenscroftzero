@@ -1,28 +1,38 @@
 <h1 align="center">Adrian Marshall Ravenscroft</h1>
 
 <p align="center">
-  <strong>Cyber Threat Intelligence · Dark Web Research · Defense Systems Engineering</strong>
+  <strong>Red Team · Purple Team · Cyber Threat Intelligence</strong>
 </p>
 
-## Long-term vision
+**If an exercise ends with no alert, what exactly did we learn?**
 
-My ambition is to establish **Ravenscroft Industries** and grow it into an independent technology group with a global reach, spanning defense, aerospace and critical infrastructure.
+I study the gap between what a red team can demonstrate and what defenders can reconstruct from their own records. A quiet dashboard leaves several possibilities open. The test may never have reached its objective. A sensor may have missed the event. The evidence may be sitting in a log that no detection rule reads.
 
-I want to bring intelligence analysts, scientists and engineers together around a question that shapes my work today. **When evidence is incomplete and time is short, what can a decision-maker safely rely on?**
+That distinction drives my research in adversary emulation, detection engineering and defense systems.
 
-## Research today
+## From exercise to evidence
 
-I study how breach claims circulate through pseudonymous communities on the dark web. Ten reports can trace back to a single unverified account. My interest lies in how analysts recognize that dependence, protect confidential sources and decide when the evidence warrants a warning.
+| Perspective | The question I bring to a review |
+| --- | --- |
+| **Red Team** | What did the authorized exercise actually demonstrate, and which assumptions remain untested? |
+| **Purple Team** | Where does the exercise timeline first diverge from the defender’s account? |
+| **Detection engineering** | Can a second analyst reproduce the finding and distinguish it from routine activity? |
 
-The same problem draws me to defense systems. A fresh timestamp on a display can conceal an old sensor reading. I want people responsible for critical decisions to see where information came from, how old it is and where uncertainty remains.
+I consider a finding resolved when a repeat exercise shows what changed. A useful review also records what the team still cannot see.
 
-## Building Ravenscroft Industries
+## Dark web intelligence
 
-**Near term** — Work alongside experienced research and engineering teams, publish findings others can examine and deepen my expertise in intelligence analysis, secure computing and electronic systems.
+A breach claim appears under three aliases. Several reports repeat it. Before treating those reports as corroboration, I want to know whether any author saw independent evidence.
 
-**Long term** — Build research laboratories and engineering teams that can take an idea from first principles through independent testing to field use. My priorities are resilient sensors, secure communications and AI systems that help people evaluate conflicting evidence.
+I study how analysts trace claims through pseudonymous communities, separate the date of disclosure from the possible date of compromise, and warn affected teams without exposing confidential sources.
 
-The institution I want to build must give its researchers the independence to challenge assumptions, report failures and change course when the evidence demands it.
+## Ravenscroft Industries
+
+My long-term ambition is to establish **Ravenscroft Industries** and grow it into an independent global technology group serving defense, aerospace and critical infrastructure.
+
+I want to bring adversarial testing into the earliest stages of engineering. For a flight display, that means asking whether a crew can recognize a stale sensor reading while the screen continues to refresh. For an intelligence system, it means asking whether an analyst can trace a warning back to the observation that justified it.
+
+My immediate goal is to work alongside experienced red and purple teams, publish research others can scrutinize and carry those lessons into the design of secure communications, sensing systems and AI decision support.
 
 ## Research interests
 
