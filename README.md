@@ -1,30 +1,35 @@
 <h1 align="center">Adrian Marshall Ravenscroft</h1>
 
 <p align="center">
-  <strong>Red Team · Purple Team · Dark Web Intelligence · AI Systems</strong>
+  <strong>Red Team · Purple Team · Dark Web Intelligence · AI &amp; Defense Systems</strong>
 </p>
 
-*A hypothetical intelligence brief*
+## When should an autonomous system surrender authority?
 
-> **02:14 UTC** — A breach claim surfaces on a dark web forum.  
-> **02:19 UTC** — Three aliases repeat it.  
-> **02:23 UTC** — An AI agent marks it *corroborated*.
+I’m an independent researcher studying how intelligent systems behave when the evidence behind a decision begins to fail.
 
-**Nine minutes. Four voices. One source.**
+A dozen intelligence reports can trace back to one anonymous post. Two flight instruments can agree because they share a faulty sensor. A team of AI agents can reach the same conclusion because every agent retrieved the same document.
 
-That’s the failure I want to catch before it reaches a decision-maker.
+**The engineering challenge is to expose that shared dependency before agreement becomes permission to act.**
 
-I study how a single claim acquires authority as it travels from a pseudonymous source through automated intelligence systems. My Red Team focus is testing where that trust can break. My Purple Team focus is finding the first trace that gives the failure away.
+## Research priorities
 
-I want to build AI agents that can follow a claim back to its origin, expose gaps in the evidence and say **“unverified”** even when every report agrees.
+**Adversarial testing and intelligence**  
+My work starts with a Red Team question. Which assumption, if it fails, would change the decision? I bring a Purple Team perspective to the next step, tracing whether defenders could recognize that failure in time. In dark web intelligence, I focus on how to establish source independence while protecting identities.
+
+**AI agents and decision authority**  
+I want to build agents that preserve the origin of each claim as they exchange information. My first test of such a system would be to withdraw a key source and measure how quickly every dependent recommendation is reconsidered.
+
+**Embedded systems and aerospace**  
+I’m interested in carrying the age and quality of a measurement from the sensor, through FPGA signal processing and embedded software, to the operator’s display. The design question is how much time a person still has to intervene when the system finally signals uncertainty.
 
 ## Ravenscroft Industries
 
-My long-term ambition is to build **Ravenscroft Industries** into an independent global technology group spanning defense, aerospace and critical infrastructure.
+My long-term ambition is to establish **Ravenscroft Industries** as an independent, global research and engineering group serving defense, aerospace and critical infrastructure.
 
-The engineering problem that ties those fields together is deceptively simple. A cockpit display can refresh every second while the sensor behind it has been silent for a minute. I want to build systems that make that lost minute visible.
+I envision laboratories where semiconductor designers, intelligence analysts and AI engineers test the same system together. Before field deployment, each team should be able to trace a critical decision back to its physical or human source, identify the conditions that would invalidate it and demonstrate how control returns to the operator.
 
-## Research interests
+## Research portfolio
 
 <details>
 <summary><strong>Intelligence, cybersecurity and low-level systems</strong></summary>
