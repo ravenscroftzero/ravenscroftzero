@@ -4,43 +4,27 @@
   <strong>Cyber Threat Intelligence · Dark Web Research · Defense Systems Engineering</strong>
 </p>
 
-I study how software can help analysts verify breach claims circulating through pseudonymous communities on the dark web. My engineering focus is **source provenance** — keeping the path from an original observation to an analyst’s conclusion intact as evidence moves between systems.
+## Long-term vision
 
-[Python example](#three-reports-one-source) · [AUREX](https://github.com/ravenscroftzero/AUREX) · [Research questions](#research-questions) · [GitLab](https://gitlab.com/ravenscroftzero)
+My ambition is to establish **Ravenscroft Industries** and grow it into an independent technology group with a global reach, spanning defense, aerospace and critical infrastructure.
 
-## Three reports, one source
+I want to bring intelligence analysts, scientists and engineers together around a question that shapes my work today. **When evidence is incomplete and time is short, what can a decision-maker safely rely on?**
 
-A forum post appears on Monday. A bulletin quotes it on Tuesday. A second analyst cites the bulletin on Friday. A dashboard counting publications shows three reports and a fresh timestamp. **How many independent observations support the claim?**
+## Research today
 
-Here’s a small Python 3 test using synthetic records. Each entry points to its immediate source. An empty tuple marks a documented origin. A missing entry means the trail is incomplete.
+I study how breach claims circulate through pseudonymous communities on the dark web. Ten reports can trace back to a single unverified account. My interest lies in how analysts recognize that dependence, protect confidential sources and decide when the evidence warrants a warning.
 
-```python
-sources = {"post": (), "bulletin": ("post",), "brief": ("bulletin",)}
+The same problem draws me to defense systems. A fresh timestamp on a display can conceal an old sensor reading. I want people responsible for critical decisions to see where information came from, how old it is and where uncertainty remains.
 
-def origins(report, path=()):
-    if report in path:
-        raise ValueError("Circular citation")
-    parents = sources[report]  # Unknown sources raise KeyError.
-    if not parents:
-        return {report}
-    return set().union(*(origins(p, path + (report,)) for p in parents))
+## Building Ravenscroft Industries
 
-roots = set().union(*(origins(r) for r in sources))
-assert roots == {"post"}
-print(len(sources), "reports,", len(roots), "documented origin")
-```
+**Near term** — Work alongside experienced research and engineering teams, publish findings others can examine and deepen my expertise in intelligence analysis, secure computing and electronic systems.
 
-**Analyst’s assessment** — All three reports lead to one post. The breach remains unverified. Friday dates the brief. The time of any intrusion is still unknown.
+**Long term** — Build research laboratories and engineering teams that can take an idea from first principles through independent testing to field use. My priorities are resilient sensors, secure communications and AI systems that help people evaluate conflicting evidence.
 
-The code follows recorded citations. Two distinct origins could still rely on the same undisclosed source. An automated analyst should surface that uncertainty before recommending an alert.
+The institution I want to build must give its researchers the independence to challenge assumptions, report failures and change course when the evidence demands it.
 
-## Engineering work
-
-[**AUREX**](https://github.com/ravenscroftzero/AUREX) explores how to check computations used by software agents. The public project brief defines a first experiment with a two-term dot product, independently calculated reference values, and a deliberately introduced error. Implementation and results are pending.
-
-## Research questions
-
-I use the same question across intelligence analysis, embedded systems and defense engineering. **What evidence would change the decision?**
+## Research interests
 
 <details>
 <summary><strong>Intelligence, cybersecurity and low-level systems</strong></summary>
@@ -113,24 +97,6 @@ I use the same question across intelligence analysis, embedded systems and defen
 | **Biomedical Engineering & Biosignal Computing** | How can a wearable distinguish motion artifacts from changes in a physiological signal while minimizing the data it retains? |
 | **Scientific Instrumentation & Metrology** | Can a second laboratory reproduce a measurement using the documented calibration procedure and uncertainty budget? |
 | **High-Assurance & Frontier Computing** | Which safety properties can formal verification establish, and which assumptions still require physical testing? |
-
-</details>
-
-<details>
-<summary><strong>Tools and methods under study</strong></summary>
-
-| Layer | Languages, tools & methods |
-| --- | --- |
-| Security & reverse engineering | Isolated laboratories, packet analysis, debugging, static and dynamic analysis, digital forensics, YARA, Sigma |
-| Data & intelligence | SQL, JSON, HTTP APIs, relational and graph modeling, statistical analysis, data provenance |
-| Systems programming | C, C++, Rust, Python, Bash, assembly fundamentals |
-| Infrastructure & engineering | Linux, Git, virtualization, containers, automated testing, observability and reproducible builds |
-| Blockchain & cryptography | Bitcoin and Ethereum protocol study, Solidity, local test networks, cryptographic libraries, test vectors |
-| Scientific computing | Python, NumPy, pandas, SciPy, statistical modeling, decimal and fixed-point arithmetic, numerical simulation |
-| Digital hardware | Verilog, SystemVerilog, VHDL, RTL simulation, synthesis, timing analysis, formal verification |
-| Embedded & electronics | Embedded Linux, RTOS, GDB, SPI, I2C, UART, JTAG, SWD, laboratory instrumentation |
-| Quantum computing | Python-based quantum simulation, Qiskit, Cirq, circuit modeling, noise analysis |
-| Mathematics & physical modeling | Linear algebra, probability, statistics, numerical analysis, optimization, DSP and uncertainty analysis |
 
 </details>
 
