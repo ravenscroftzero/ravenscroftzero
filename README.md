@@ -1,35 +1,32 @@
-<h1 align="center">Adrian Marshall Ravenscroft</h1>
+# Adrian Marshall Ravenscroft
 
-<p align="center">
-  <strong>Red Team · Purple Team · Dark Web Intelligence · AI &amp; Defense Systems</strong>
-</p>
+**Independent Researcher · Cyber Threat Intelligence & Systems Assurance**
 
-## When should an autonomous system surrender authority?
+I study how analysts and engineers detect a failure that several apparently independent sources have in common. My research spans dark web intelligence, Red Team and Purple Team methods, AI agents and embedded systems.
 
-I’m an independent researcher studying how intelligent systems behave when the evidence behind a decision begins to fail.
+[Research initiative](https://gitlab.com/ravenscroft-industries/public/about) · [GitLab](https://gitlab.com/ravenscroftzero)
 
-A dozen intelligence reports can trace back to one anonymous post. Two flight instruments can agree because they share a faulty sensor. A team of AI agents can reach the same conclusion because every agent retrieved the same document.
+## The question behind my work
 
-**The engineering challenge is to expose that shared dependency before agreement becomes permission to act.**
+**If we withdrew the strongest source, which conclusions would still hold?**
 
-## Research priorities
+Consider a breach claim repeated under several aliases. The publication dates establish when the claim circulated. The date of the alleged intrusion remains an open question. A new incident and the recirculation of an old disclosure could explain the same reports.
 
-**Adversarial testing and intelligence**  
-My work starts with a Red Team question. Which assumption, if it fails, would change the decision? I bring a Purple Team perspective to the next step, tracing whether defenders could recognize that failure in time. In dark web intelligence, I focus on how to establish source independence while protecting identities.
+I would look for an independent record that distinguishes those explanations. Until then, I would report the claim, identify the gap and specify what evidence would change my assessment.
 
-**AI agents and decision authority**  
-I want to build agents that preserve the origin of each claim as they exchange information. My first test of such a system would be to withdraw a key source and measure how quickly every dependent recommendation is reconsidered.
+## Engineering priorities
 
-**Embedded systems and aerospace**  
-I’m interested in carrying the age and quality of a measurement from the sensor, through FPGA signal processing and embedded software, to the operator’s display. The design question is how much time a person still has to intervene when the system finally signals uncertainty.
+**Red Team and Purple Team** — In an authorized exercise, I would compare the event timeline with the records available to defenders. The first discrepancy tells us where to investigate. A repeat exercise tests whether the correction worked.
+
+**AI agents** — If a source is withdrawn, how many recommendations still depend on it? I want to measure how quickly a group of agents can identify those recommendations and flag them for review.
+
+**Defense and aerospace systems** — Two instruments can agree while sharing a faulty sensor. I study how to preserve measurement time and source identity through signal processing, embedded software and the operator display. The critical measure is the time left for a person to intervene.
 
 ## Ravenscroft Industries
 
-My long-term ambition is to establish **Ravenscroft Industries** as an independent, global research and engineering group serving defense, aerospace and critical infrastructure.
+Ravenscroft Industries is my independent research initiative. My long-term goal is to develop it into a technology group serving defense, aerospace and critical infrastructure. I want intelligence analysts, hardware designers and AI engineers to test the same decisions together, from the original observation to the moment an operator acts.
 
-I envision laboratories where semiconductor designers, intelligence analysts and AI engineers test the same system together. Before field deployment, each team should be able to trace a critical decision back to its physical or human source, identify the conditions that would invalidate it and demonstrate how control returns to the operator.
-
-## Research portfolio
+## Fields of study and references
 
 <details>
 <summary><strong>Intelligence, cybersecurity and low-level systems</strong></summary>
