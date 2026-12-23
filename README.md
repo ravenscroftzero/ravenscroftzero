@@ -2,25 +2,32 @@
 
 **Cyber Threat Intelligence and Systems Assurance**
 
-I specialize in tracing how unreliable information reaches people and systems that act on it. My work connects dark web intelligence, adversarial testing and the engineering of AI and embedded systems.
+I lead [Ravenscroft Industries](https://gitlab.com/ravenscroft-industries/public/about), an independent research initiative. I study how a single error can pass through several apparently independent sources and shape an intelligence assessment or an engineering decision.
 
-## Intelligence analysis
+**Contact**  
+I welcome research collaborations, technical reviews and engineering opportunities. You can reach me directly at [adrianmarshallravenscroft@gmail.com](mailto:adrianmarshallravenscroft@gmail.com).
 
-When a breach claim resurfaces under several aliases, I trace each account to its earliest available source. I separate the date of disclosure from the date of compromise and identify what evidence would distinguish a new incident from an old release.
+## Research focus
 
-## Red Team and Purple Team
+### Intelligence and source verification
 
-I compare the timeline of an authorized exercise with what defenders could observe at each stage. The first gap guides the investigation. Repeating the exercise shows whether the team can now detect the event and reconstruct it from its own records.
+When several dark web accounts report a breach, I trace each claim to its earliest available evidence. A recent post can describe an old incident. I look for an independent observation that can establish when the event occurred and state what would change my assessment.
 
-## AI and defense systems
+### Red Team and Purple Team
 
-My research focuses on shared dependencies. Several AI agents can rely on one document. Two flight instruments can rely on one sensor. In both cases, agreement can hide a single point of failure.
+I compare what happened during an authorized exercise with what defenders could see at the time. The first discrepancy helps distinguish a missing record from an alert that never reached an analyst. I use repeat exercises to test whether the team can now reconstruct the event.
 
-I focus on two measures. How quickly does the system flag decisions affected by a faulty input? How much time does the operator have to intervene?
+### AI agents and embedded systems
 
-## Ravenscroft Industries
+An AI agent can cite three reports that all rely on one document. A flight crew can see two instruments that rely on one sensor. In both cases, I want to know which decisions depend on that single input and how much time remains to correct them.
 
-I lead [Ravenscroft Industries](https://gitlab.com/ravenscroft-industries/public/about), an independent research initiative. My long-term goal is to build a global engineering group developing secure computing, sensing and communications systems for defense, aerospace and critical infrastructure.
+My research priorities are to measure how quickly agents revise recommendations after a source is withdrawn and how much warning an operator receives when a sensor stops providing fresh data.
+
+## Long-term vision
+
+My goal is to develop Ravenscroft Industries into a global engineering group working on secure computing, sensing and communications for defense, aerospace and critical infrastructure. I want analysts, chip designers and systems engineers to test how a fault at the source changes the decision a person makes at the controls.
+
+[**AUREX research brief**](https://github.com/ravenscroftzero/AUREX) outlines my first proposed experiment in verifiable computation and the criteria for evaluating its results.
 
 <details>
 <summary><strong>Additional research fields</strong></summary>
@@ -68,11 +75,10 @@ These links identify public sources for independent study. They imply no affilia
 
 </details>
 
+## Correspondence
 
-I limit security testing to systems I own or have explicit permission to assess. My research on autonomous systems focuses on safety, human oversight and non-weaponized applications.
+For a technical discussion, a brief description of the problem and a link to public material are enough to start. Please follow the [security policy](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/SECURITY.md) before sharing sensitive information.
 
-[GitLab](https://gitlab.com/ravenscroftzero)
+I limit security testing to authorized systems. My work on autonomy focuses on safety, human oversight and non-weaponized applications.
 
-[Contribution guide](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/CONTRIBUTING.md)
-
-[Security policy](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/SECURITY.md)
+[GitLab profile](https://gitlab.com/ravenscroftzero) and [contribution guide](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/CONTRIBUTING.md)
