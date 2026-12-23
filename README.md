@@ -6,116 +6,122 @@
 <a href="https://github.com/ravenscroftzero"><img src="profile/github.svg" alt="GitHub" width="112" height="38"></a> &nbsp; <a href="https://gitlab.com/ravenscroftzero"><img src="profile/gitlab.svg" alt="GitLab" width="112" height="38"></a> &nbsp; <a href="mailto:adrianmarshallravenscroft@gmail.com"><img src="profile/email.svg" alt="Email" width="102" height="38"></a>
 </p>
 
-I specialize in **dark web intelligence, digital forensics and the reliability of AI systems**. I trace claims back to their sources, reconstruct incident timelines and assess which conclusions still hold when the strongest evidence falls away.
+I work on **dark web intelligence, digital forensics and incident response**. When a breach claim surfaces, my first concern is whether someone still has access.
 
-For feedback, technical support and research collaboration, reach me at [adrianmarshallravenscroft@gmail.com](mailto:adrianmarshallravenscroft@gmail.com).
+## Dark web investigations
 
-## Intelligence assessment
+A seller may be offering an old collection, a recent export or access to a live system. Each possibility calls for a different response.
 
-A disclosure can be genuine, years old and attributed to the wrong person. I treat **authenticity, recency and attribution** as separate judgments. Each calls for different evidence.
+I trace the claim across aliases and earlier disclosures. I compare the age of the records with the likely window of access and the date of the earliest post I can verify. If three posts contain the same unusual typo, I check whether all three copied an earlier account before treating them as independent reports.
 
-In pseudonymous communities, I trace the history of a claim across aliases and publications. I distinguish what a source observed firsthand from what it repeated. When the evidence supports a warning but leaves attribution unresolved, I explain both findings without exposing confidential sources.
+If the evidence warrants a warning, I can notify the affected team before I know who was behind the post. I preserve the relevant timestamps and source references, explain what remains uncertain and keep identifying details out of the wider report.
 
-## Technical capabilities
+## Incident response
 
-**Incident reconstruction**  
-I align endpoint, network and application records on a common timeline. I separate when an event occurred, when a system recorded it and when an analyst could see it. That distinction helps locate gaps in collection, detection and response.
+**I record “listing removed” and “access revoked” as separate findings.**
 
-**Security engineering**  
-I evaluate controls in authorized environments, compare observed behavior with expected behavior and repeat the test after a change. I also check ordinary activity to see how often a control raises a false alarm.
+Where a provider can act on an exposed file or an impersonation page, I prepare a redacted abuse report and track the removal request. On systems I’m authorized to manage, I can restrict an affected account, revoke active sessions and coordinate credential resets.
 
-**AI agents and decision support**  
-I examine how agents select evidence, use tools and revise conclusions. When a source is withdrawn, I trace which recommendations the system should reopen. I look for missed dependencies and measure how long a correction takes to reach the operator.
+I then check identity and application records for continued access. If the logs end before the change took effect, I leave that finding open and record what evidence would resolve it.
 
-**Embedded and aerospace systems**  
-I study a measurement’s path from sensor to display. Filtering, clock drift and transmission delays all affect the age of a reading. My focus is whether the operator can recognize stale information while there is still time to act.
+## Systems research
 
-## Research direction
+I’m interested in what happens after an error is discovered. When an analyst retracts a source, I want to know which AI recommendations still depend on it. When a sensor fails, I want to know how long its last reading remains on the operator’s display.
 
-I want to bring source verification into the design of intelligent systems. An analyst should be able to trace a judgment to its evidence. An engineer should be able to trace an alert to a measurement. Both should be able to tell when the underlying information has changed.
+The interval I care about starts when the first contradictory evidence arrives and ends when a person has enough information to act.
 
-## Areas of research
+## Areas of practice and research
 
 <details>
-<summary><strong>Intelligence, digital forensics and systems security</strong></summary>
+<summary><strong>Threat intelligence and digital forensics</strong></summary>
 
-| Discipline | Research question |
+| Area | Method |
 | --- | --- |
-| **Strategic and cyber threat intelligence** | When several reports cite different aliases, what evidence would establish that their sources are independent? |
-| **Dark web intelligence and OSINT** | Which elements of a disclosure can a public source corroborate without identifying the person who supplied it? |
-| **Digital forensics** | What sequence of events remains defensible after accounting for clock drift and missing logs? |
-| **Security engineering** | How can a messaging system minimize the metadata it retains while preserving enough evidence to investigate abuse? |
-| **Detection engineering** | How often does a detection rule flag ordinary activity, and which benign examples explain those false alarms? |
-| **Malware analysis and reverse engineering** | Which behaviors can a responder establish from an executable’s structure, and which require observations in an isolated lab? |
-| **Operating systems and low-level computing** | How do memory protection and process isolation limit the effects of a software fault? |
-| **Critical infrastructure and cyber-physical security** | Can an industrial controller recover safely when a trusted sensor starts returning stale values? |
+| Source evaluation | Trace the earliest available reference, distinguish firsthand reporting from quotation and document common sources. |
+| Dark web exposure assessment | Compare the claim with earlier disclosures and records the affected party can lawfully verify. Keep private records out of the assessment. |
+| Open-source intelligence | Establish what public records corroborate, when they were available and whether they changed after publication. |
+| Attribution | Evaluate a familiar alias, the account using it and the actor behind an incident as separate questions. Record plausible alternatives. |
+| Incident reconstruction | Align endpoint, network, identity and application records. Account for time zones, clock drift and delayed ingestion. |
+| Protective intelligence | Identify who may be affected, what can be shared safely and which new facts would justify revising a warning. |
 
 </details>
 
 <details>
-<summary><strong>Defense, aerospace, space and resilient infrastructure</strong></summary>
+<summary><strong>Incident response and security engineering</strong></summary>
 
-| Discipline | Research question |
+| Area | Method |
 | --- | --- |
-| **Defense technology and mission-system assurance** | How can engineers demonstrate that a fault in one subsystem stays contained when several components share resources? |
-| **C4ISR and secure information systems** | Can a recipient trace a report back to its source after different systems have translated and combined it? |
-| **Wearable field systems** | How do battery life, heat and ergonomics affect the reliability of wearable electronics during prolonged use? |
-| **Aerospace and aviation systems** | How should an avionics display communicate the age and reliability of a navigation estimate? |
-| **Space systems and satellite engineering** | How can satellite telemetry help an engineer distinguish an onboard fault from a gap in the communications link? |
-| **Robotics and autonomous systems** | When sensors disagree, how should an autonomous platform indicate uncertainty and return control to a human operator? |
-| **Sensing, optics and field electronics** | How do temperature and stray light affect the calibration of a field instrument? |
-| **National security and critical-system resilience** | Which shared dependencies could cause two apparently independent infrastructure services to fail together? |
+| Evidence preservation | Record the source, collection time, handling history and integrity checks for authorized evidence. Work from copies where appropriate. |
+| Containment | Establish the affected identities and services with the system owner. Document the scope, timing and expected impact of each intervention. |
+| Incident coordination | Prepare a short handoff for the owner or response team with confirmed facts, open questions and the next decision. |
+| Recovery | Check that legitimate access works, verify that affected sessions have ended and review subsequent activity for recurrence. |
+| Detection engineering | Compare event time with alert delivery, test the same condition after a correction and measure false alarms against routine activity. |
+| Malware analysis and reverse engineering | Distinguish what a file’s structure suggests from behavior observed in an isolated lab. |
+| Operating systems | Examine how process isolation, memory protection and privilege boundaries limit the impact of a fault. |
 
 </details>
 
 <details>
-<summary><strong>Electronics, semiconductors, embedded systems and AI</strong></summary>
+<summary><strong>AI agents, machine learning and verification</strong></summary>
 
-| Discipline | Research question |
+| Area | Research focus |
 | --- | --- |
-| **Electrical and electronic engineering** | How much of the variation in a measurement comes from the signal, the analog circuit or the converter? |
-| **FPGA, ASIC, VLSI and RTL engineering** | Which timing and reset assumptions can be checked in RTL simulation, and which require measurements on hardware? |
-| **Semiconductor science and manufacturing** | How do process variation, packaging and temperature affect the reliability of a chip? |
-| **Computer architecture and advanced computing** | When does moving data between memory and a processor cost more energy than performing the calculation? |
-| **Embedded systems and firmware engineering** | Can a device recover to a known working state after a power failure interrupts a firmware update? |
-| **Hardware security and trusted computing** | What can a measured boot record establish about the software that started a device, and where does that evidence end? |
-| **RF, communications and signal processing** | How do sampling, filtering and interference affect what can be inferred from a radio signal or an image? |
-| **Machine learning and high-performance computing** | When a sensor degrades, does an AI model still outperform a simpler baseline, and is its confidence justified? |
-| **AI agents and tool use** | Can an agent detect a plausible but incorrect result and explain why it needs human review? |
+| Agent evaluation | Define expected outcomes before testing. Score the final result, evidence quality and the decision to ask for human review separately. |
+| Multi-agent systems | Trace shared documents and tool outputs across agents to identify dependent conclusions and duplicate evidence. |
+| Tool reliability | Test how an agent responds to stale data, missing fields and a plausible result that conflicts with an independent reference. |
+| Model evaluation | Compare a model against a simpler baseline, then examine errors by input quality and operating condition. |
+| Human oversight | Identify the decisions an operator can reverse, the information needed to do so and the time available. |
+| Formal verification | State the property a model must satisfy and make explicit which assumptions still require physical testing. |
 
 </details>
 
 <details>
-<summary><strong>Bitcoin, blockchain, cryptography and computational methods</strong></summary>
+<summary><strong>Electronics, semiconductors and embedded computing</strong></summary>
 
-| Discipline | Research question |
+| Area | Research focus |
 | --- | --- |
-| **Bitcoin and protocol verification** | Do independent Bitcoin implementations reach the same validation decision on a fixed set of local test cases? |
-| **Blockchain and cryptographic engineering** | Can a reviewer reproduce a blockchain state transition from the same inputs and verify the result against published test vectors? |
-| **Quantitative methods and scientific computing** | How do rounding, evaluation order and measurement uncertainty affect the conclusion drawn from a computation? |
-| **Quantum computing and quantum engineering** | How does a quantum circuit compare with a classical baseline when both must meet the same accuracy target? |
+| Analog and digital electronics | Separate sensor noise from amplifier drift, converter error and sampling effects. |
+| FPGA, ASIC and RTL design | Examine reset behavior, timing assumptions and how data stays paired with its timestamp across clock domains. |
+| Semiconductor engineering | Relate device variation, packaging and thermal stress to instrument drift and reliability. |
+| Firmware and hardware security | Study recovery after an interrupted update and the limits of what boot measurements establish. |
+| Computer architecture | Account for memory traffic, scheduling and latency under load when comparing compute designs. |
+| RF, signal and image processing | Measure how sampling, filtering and interference affect the visibility and timing of short events. |
 
 </details>
 
 <details>
-<summary><strong>Mathematics, physics, quantum hardware and human–machine systems</strong></summary>
+<summary><strong>Defense, aerospace and human systems</strong></summary>
 
-| Discipline | Research question |
+| Area | Research focus |
 | --- | --- |
-| **Mathematics and theoretical foundations** | Which assumptions does a model rely on, and how sensitive is its conclusion to small changes in the inputs? |
-| **Physics and applied science** | Can a physical model predict the drift of an electronic measurement as temperature changes? |
-| **Quantum hardware and information science** | How do noise and readout errors affect the repeatability of a quantum measurement? |
-| **Materials science and advanced manufacturing** | How do repeated bending and thermal cycles affect conductive materials used in wearable electronics? |
-| **Human augmentation and wearable computing** | Which interface cues help a person recognize an unreliable reading without distracting them from the task? |
-| **Biomedical engineering and biosignal computing** | How can a wearable distinguish motion artifacts from changes in a physiological signal while minimizing the data it retains? |
-| **Scientific instrumentation and metrology** | Can a second laboratory reproduce a measurement using the documented calibration procedure and uncertainty budget? |
-| **Formal verification** | Which safety properties can formal verification establish, and which assumptions still require physical testing? |
+| Defense information systems and C4ISR | Preserve source identity, uncertainty and observation time as reports move between systems. |
+| Avionics and space systems | Distinguish an onboard fault from a delayed telemetry update or a break in the communications link. |
+| Robotics and autonomy | Study how conflicting sensor readings affect navigation confidence and the handover to a human operator. |
+| Wearable electronics and biosignals | Separate motion artifacts from physiological changes while limiting the personal data retained. |
+| Human factors | Compare how display cues affect recognition of stale information under time pressure. |
+| Critical infrastructure | Identify shared dependencies between redundant services and evaluate recovery when a common component fails. |
+
+</details>
+
+<details>
+<summary><strong>Scientific computing, mathematics and physical systems</strong></summary>
+
+| Area | Research focus |
+| --- | --- |
+| Numerical analysis | Compare independent calculations and quantify the effects of rounding, input uncertainty and evaluation order. |
+| Mathematics and statistics | Identify model assumptions, test sensitivity and report the range over which a conclusion holds. |
+| Physics and instrumentation | Model thermal drift, document calibration and build an uncertainty budget for repeatable measurements. |
+| Materials and manufacturing | Study how bending, heat and repeated use change the behavior of sensors and conductive materials. |
+| Bitcoin, blockchain and applied cryptography | Check protocol interoperability and transaction validation against published reference cases in isolated environments. |
+| Quantum computing and hardware | Compare repeated measurements under changing noise conditions and separate readout error from model assumptions. |
 
 </details>
 
 <details>
 <summary><strong>Selected references</strong></summary>
 
+- [NIST Incident Response Recommendations](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
+- [FIRST CSIRT Services Framework](https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2-1)
 - [FIRST on source evaluation and information reliability](https://www.first.org/global/sigs/cti/curriculum/source-evaluation)
 - [UK Common Analytical Standards](https://www.gov.uk/government/publications/phia-common-analytical-standards/phia-common-analytical-standards)
 - [NIST Guide to Cyber Threat Information Sharing](https://csrc.nist.gov/pubs/sp/800/150/final)
@@ -125,6 +131,9 @@ I want to bring source verification into the design of intelligent systems. An a
 
 </details>
 
-## Responsible research
+## Contact
 
-I limit security testing to systems I own or have permission to assess. I use public or synthetic examples and protect source identities. Please keep sensitive information out of introductory emails. See the [security policy](SECURITY.md) for reporting guidance.
+Feedback, technical questions and support requests  
+[adrianmarshallravenscroft@gmail.com](mailto:adrianmarshallravenscroft@gmail.com)
+
+Please omit credentials, private records and confidential source details from email. See the [security policy](SECURITY.md) for sensitive reports.
