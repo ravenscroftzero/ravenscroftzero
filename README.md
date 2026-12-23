@@ -1,84 +1,118 @@
 # Adrian Marshall Ravenscroft
 
-**Cyber Threat Intelligence and Systems Assurance**
+**Independent researcher in dark web intelligence and systems assurance**
 
-I lead [Ravenscroft Industries](https://gitlab.com/ravenscroft-industries/public/about), an independent research initiative. I study how a single error can pass through several apparently independent sources and shape an intelligence assessment or an engineering decision.
+**A fresh post can describe a breach that happened years ago.**
+
+I separate when the records were created, when someone may have obtained them and when the claim first surfaced on the dark web.
+
+Those dates shape a defender’s first decision about whether to investigate a fresh intrusion, reassess an earlier exposure or do both.
 
 **Contact**  
-I welcome research collaborations, technical reviews and engineering opportunities. You can reach me directly at [adrianmarshallravenscroft@gmail.com](mailto:adrianmarshallravenscroft@gmail.com).
+For feedback, technical support or research collaboration, email [adrianmarshallravenscroft@gmail.com](mailto:adrianmarshallravenscroft@gmail.com). Please keep your first message free of sensitive data.
 
-## Research focus
+## Dark web intelligence
 
-### Intelligence and source verification
+My focus is the credibility of breach claims in pseudonymous communities. I trace reporting back to the earliest available observation and look for independent evidence that could change the assessment.
 
-When several dark web accounts report a breach, I trace each claim to its earliest available evidence. A recent post can describe an old incident. I look for an independent observation that can establish when the event occurred and state what would change my assessment.
+I keep three judgments separate.
 
-### Red Team and Purple Team
-
-I compare what happened during an authorized exercise with what defenders could see at the time. The first discrepancy helps distinguish a missing record from an alert that never reached an analyst. I use repeat exercises to test whether the team can now reconstruct the event.
-
-### AI agents and embedded systems
-
-An AI agent can cite three reports that all rely on one document. A flight crew can see two instruments that rely on one sensor. In both cases, I want to know which decisions depend on that single input and how much time remains to correct them.
-
-My research priorities are to measure how quickly agents revise recommendations after a source is withdrawn and how much warning an operator receives when a sensor stops providing fresh data.
-
-## Long-term vision
-
-My goal is to develop Ravenscroft Industries into a global engineering group working on secure computing, sensing and communications for defense, aerospace and critical infrastructure. I want analysts, chip designers and systems engineers to test how a fault at the source changes the decision a person makes at the controls.
-
-[**AUREX research brief**](https://github.com/ravenscroftzero/AUREX) outlines my first proposed experiment in verifiable computation and the criteria for evaluating its results.
-
-<details>
-<summary><strong>Additional research fields</strong></summary>
-
-- Digital forensics, reverse engineering, operating systems and critical infrastructure
-- Satellite systems, robotics, wearable electronics and human factors
-- Semiconductor design, FPGA and ASIC architecture, firmware and hardware security
-- Radio frequency engineering, signal processing and scientific instrumentation
-- Blockchain protocols, cryptography, quantum computing and numerical methods
-- Mathematics, physics and materials science
-
-</details>
-
-<details>
-<summary><strong>Public sources on intelligence analysis and cybersecurity</strong></summary>
-
-| Source | Question it helps me ask |
+| Judgment | What I look for |
 | --- | --- |
-| [UK PHIA Common Analytical Standards](https://www.gov.uk/government/publications/phia-common-analytical-standards/phia-common-analytical-standards) | How do source reliability, age and possible deception affect confidence in a judgment? |
-| [NIST Cyber Threat Information Sharing](https://csrc.nist.gov/pubs/sp/800/150/final) | Which details can defenders share while protecting the people behind a report? |
-| [CIA Psychology of Intelligence Analysis, chapter 8](https://www.cia.gov/resources/csi/static/Psychology-of-Intelligence-Analysis.pdf#page=123) | Which observation would distinguish the competing explanations? |
-| [FBI IC3 advisory on impersonation](https://www.ic3.gov/PSA/2025/PSA250515) | How can I verify the sender through an independent channel? |
-| [NSA and partners Event logging and threat detection](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3880942/nsa-joins-allies-in-releasing-best-practices-for-event-logging/) | Can a defender trace an alert to the original event and verify the integrity of the log? |
+| Authenticity | Whether a legitimate source can corroborate the claim without exposing private records |
+| Recency | Evidence that dates the alleged access independently of the publication date |
+| Attribution | Evidence connecting an actor to the event beyond the use of a familiar alias |
 
-These links identify public sources for independent study. They imply no affiliation, endorsement or security clearance.
+A defender may have enough evidence to protect affected users while attribution remains open. My aim is to make that distinction clear in the first assessment and preserve the anonymity of confidential sources.
+
+## Red Team and Purple Team
+
+I study the difference between what a team can reconstruct after an authorized exercise and what a defender could actually see while it was unfolding.
+
+An event recorded at 09:00 and delivered to an analyst at 09:20 belongs on two timelines. That twenty-minute gap affects how I evaluate detection coverage, alert handling and the time available to respond.
+
+## AI agents and engineering reliability
+
+**If a source is withdrawn, which decisions must be reopened?**
+
+I want to design agents that retain the evidence behind each recommendation and flag dependent judgments when a source changes. In embedded and aerospace systems, I study the related problem of two displays agreeing because both depend on a single faulty sensor.
+
+My long-term goal is to work with intelligence analysts, hardware designers and AI engineers on systems that give people enough evidence and time to intervene.
+
+[**AUREX**](https://github.com/ravenscroftzero/AUREX) is my public research brief on verifiable computation. It sets out a proposed experiment, an independent reference calculation and criteria for evaluating errors.
+
+## Research interests
+
+<details>
+<summary><strong>Intelligence, forensics and system security</strong></summary>
+
+| Field | Research question |
+| --- | --- |
+| Dark web intelligence and OSINT | Which reports contain a firsthand observation, and which simply cite each other? |
+| Strategic and protective intelligence | What would justify a warning while the identity behind a claim remains uncertain? |
+| Digital forensics | How much of an incident timeline survives clock drift, missing records and delayed ingestion? |
+| Malware analysis and reverse engineering | Which conclusions about a binary can I support from its structure, and which require observation in an isolated lab? |
+| Operating systems and hardware security | Which failures stay inside a process boundary, and which affect the rest of the system? |
+| Critical infrastructure | How can operators recognize a stale measurement while a controller continues to report normal status? |
 
 </details>
 
 <details>
-<summary><strong>Further technical reading</strong></summary>
+<summary><strong>AI agents, computing and mathematical verification</strong></summary>
 
-- [Privacy engineering and risk management](https://www.nist.gov/privacy-framework)
-- [A history of onion routing](https://www.torproject.org/about/history/)
-- [Bitcoin protocol](https://developer.bitcoin.org/devguide/block_chain.html)
-- [Ethereum developer documentation](https://ethereum.org/en/developers/docs/)
-- [NIST systems security engineering](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final)
-- [NIST secure software development](https://csrc.nist.gov/pubs/sp/800/218/final)
-- [MITRE ATT&CK](https://attack.mitre.org/)
-- [MITRE EMB3D](https://emb3d.mitre.org/)
-- [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/)
-- [DARPA Defense Sciences Office](https://www.darpa.mil/about/offices/dso)
-- [MIT OpenCourseWare](https://ocw.mit.edu/)
-- [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en)
-- [NIST post-quantum cryptography](https://csrc.nist.gov/projects/post-quantum-cryptography)
+| Field | Research question |
+| --- | --- |
+| Multi-agent systems | If several agents use one source, how can a reviewer identify every recommendation that depends on it? |
+| Machine learning | How well do confidence estimates hold up when the input distribution changes? |
+| Scientific computing | When does rounding error become large enough to change a decision? |
+| Computer architecture | How do memory bandwidth and scheduling affect the worst observed response time? |
+| Blockchain and applied cryptography | Can independent implementations agree on the same transaction history and reject the same invalid inputs? |
+| Quantum computing | How much of a measurement discrepancy can device noise explain? |
 
 </details>
 
-## Correspondence
+<details>
+<summary><strong>Electronics, semiconductors and sensing</strong></summary>
 
-For a technical discussion, a brief description of the problem and a link to public material are enough to start. Please follow the [security policy](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/SECURITY.md) before sharing sensitive information.
+| Field | Research question |
+| --- | --- |
+| FPGA, ASIC and RTL design | How can a verification test show that a measurement and its timestamp remain paired across clock domains? |
+| Firmware and embedded systems | After a restart, can a device distinguish a saved reading from a fresh sample? |
+| RF and digital signal processing | How much delay does a filter add before a short event becomes visible? |
+| Optics and image processing | How do temperature and stray light affect the reliability of an image sensor? |
+| Semiconductor physics and materials | How does thermal drift at the device level affect a calibrated instrument? |
 
-I limit security testing to authorized systems. My work on autonomy focuses on safety, human oversight and non-weaponized applications.
+</details>
 
-[GitLab profile](https://gitlab.com/ravenscroftzero) and [contribution guide](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/CONTRIBUTING.md)
+<details>
+<summary><strong>Defense, aerospace and human factors</strong></summary>
+
+| Field | Research question |
+| --- | --- |
+| Defense systems and C4ISR | Can an analyst trace a fused report back to the original observations after several systems exchange it? |
+| Avionics and satellite telemetry | Can a ground team distinguish an onboard fault from a gap in the communications link? |
+| Robotics and autonomy | When sensors disagree, how much time does an operator have to take control? |
+| Wearable electronics | How do motion, heat and battery constraints affect signal quality and the wearer’s ability to interpret a warning? |
+| Physics and instrumentation | How much uncertainty comes from the instrument, the environment and the model used to interpret the reading? |
+
+</details>
+
+<details>
+<summary><strong>Selected references</strong></summary>
+
+- [FIRST on source evaluation and information reliability](https://www.first.org/global/sigs/cti/curriculum/source-evaluation)
+- [UK Common Analytical Standards](https://www.gov.uk/government/publications/phia-common-analytical-standards/phia-common-analytical-standards)
+- [NIST Guide to Cyber Threat Information Sharing](https://csrc.nist.gov/pubs/sp/800/150/final)
+- [FIRST Traffic Light Protocol](https://www.first.org/tlp/)
+- [NIST Systems Security Engineering](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final)
+- [NASA Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/)
+
+</details>
+
+## Responsible research
+
+I limit security testing to systems I own or have explicit permission to assess. I use public or synthetic examples and focus on human oversight in autonomous systems.
+
+[GitLab profile](https://gitlab.com/ravenscroftzero)  
+[Contribution guide](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/CONTRIBUTING.md)  
+[Private security reporting](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/SECURITY.md)
