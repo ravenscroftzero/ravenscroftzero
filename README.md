@@ -1,99 +1,115 @@
 # Adrian Marshall Ravenscroft
 
-**Independent researcher in dark web intelligence and systems assurance**
+<img src="profile/research.svg" alt="Independent research in cyber threat intelligence and systems assurance" width="960">
 
-**A fresh post can describe a breach that happened years ago.**
+<p align="center">
+<a href="https://github.com/ravenscroftzero"><img src="profile/github.svg" alt="GitHub" width="112" height="38"></a> &nbsp; <a href="https://gitlab.com/ravenscroftzero"><img src="profile/gitlab.svg" alt="GitLab" width="112" height="38"></a> &nbsp; <a href="mailto:adrianmarshallravenscroft@gmail.com"><img src="profile/email.svg" alt="Email" width="102" height="38"></a>
+</p>
 
-I separate when the records were created, when someone may have obtained them and when the claim first surfaced on the dark web.
+I specialize in **dark web intelligence, digital forensics and the reliability of AI systems**. I trace claims back to their sources, reconstruct incident timelines and assess which conclusions still hold when the strongest evidence falls away.
 
-Those dates shape a defender’s first decision about whether to investigate a fresh intrusion, reassess an earlier exposure or do both.
+For feedback, technical support and research collaboration, reach me at [adrianmarshallravenscroft@gmail.com](mailto:adrianmarshallravenscroft@gmail.com).
 
-**Contact**  
-For feedback, technical support or research collaboration, email [adrianmarshallravenscroft@gmail.com](mailto:adrianmarshallravenscroft@gmail.com). Please keep your first message free of sensitive data.
+## Intelligence assessment
 
-## Dark web intelligence
+A disclosure can be genuine, years old and attributed to the wrong person. I treat **authenticity, recency and attribution** as separate judgments. Each calls for different evidence.
 
-My focus is the credibility of breach claims in pseudonymous communities. I trace reporting back to the earliest available observation and look for independent evidence that could change the assessment.
+In pseudonymous communities, I trace the history of a claim across aliases and publications. I distinguish what a source observed firsthand from what it repeated. When the evidence supports a warning but leaves attribution unresolved, I explain both findings without exposing confidential sources.
 
-I keep three judgments separate.
+## Technical capabilities
 
-| Judgment | What I look for |
-| --- | --- |
-| Authenticity | Whether a legitimate source can corroborate the claim without exposing private records |
-| Recency | Evidence that dates the alleged access independently of the publication date |
-| Attribution | Evidence connecting an actor to the event beyond the use of a familiar alias |
+**Incident reconstruction**  
+I align endpoint, network and application records on a common timeline. I separate when an event occurred, when a system recorded it and when an analyst could see it. That distinction helps locate gaps in collection, detection and response.
 
-A defender may have enough evidence to protect affected users while attribution remains open. My aim is to make that distinction clear in the first assessment and preserve the anonymity of confidential sources.
+**Security engineering**  
+I evaluate controls in authorized environments, compare observed behavior with expected behavior and repeat the test after a change. I also check ordinary activity to see how often a control raises a false alarm.
 
-## Red Team and Purple Team
+**AI agents and decision support**  
+I examine how agents select evidence, use tools and revise conclusions. When a source is withdrawn, I trace which recommendations the system should reopen. I look for missed dependencies and measure how long a correction takes to reach the operator.
 
-I study the difference between what a team can reconstruct after an authorized exercise and what a defender could actually see while it was unfolding.
+**Embedded and aerospace systems**  
+I study a measurement’s path from sensor to display. Filtering, clock drift and transmission delays all affect the age of a reading. My focus is whether the operator can recognize stale information while there is still time to act.
 
-An event recorded at 09:00 and delivered to an analyst at 09:20 belongs on two timelines. That twenty-minute gap affects how I evaluate detection coverage, alert handling and the time available to respond.
+## Research direction
 
-## AI agents and engineering reliability
+I want to bring source verification into the design of intelligent systems. An analyst should be able to trace a judgment to its evidence. An engineer should be able to trace an alert to a measurement. Both should be able to tell when the underlying information has changed.
 
-**If a source is withdrawn, which decisions must be reopened?**
-
-I want to design agents that retain the evidence behind each recommendation and flag dependent judgments when a source changes. In embedded and aerospace systems, I study the related problem of two displays agreeing because both depend on a single faulty sensor.
-
-My long-term goal is to work with intelligence analysts, hardware designers and AI engineers on systems that give people enough evidence and time to intervene.
-
-[**AUREX**](https://github.com/ravenscroftzero/AUREX) is my public research brief on verifiable computation. It sets out a proposed experiment, an independent reference calculation and criteria for evaluating errors.
-
-## Research interests
+## Areas of research
 
 <details>
-<summary><strong>Intelligence, forensics and system security</strong></summary>
+<summary><strong>Intelligence, digital forensics and systems security</strong></summary>
 
-| Field | Research question |
+| Discipline | Research question |
 | --- | --- |
-| Dark web intelligence and OSINT | Which reports contain a firsthand observation, and which simply cite each other? |
-| Strategic and protective intelligence | What would justify a warning while the identity behind a claim remains uncertain? |
-| Digital forensics | How much of an incident timeline survives clock drift, missing records and delayed ingestion? |
-| Malware analysis and reverse engineering | Which conclusions about a binary can I support from its structure, and which require observation in an isolated lab? |
-| Operating systems and hardware security | Which failures stay inside a process boundary, and which affect the rest of the system? |
-| Critical infrastructure | How can operators recognize a stale measurement while a controller continues to report normal status? |
+| **Strategic and cyber threat intelligence** | When several reports cite different aliases, what evidence would establish that their sources are independent? |
+| **Dark web intelligence and OSINT** | Which elements of a disclosure can a public source corroborate without identifying the person who supplied it? |
+| **Digital forensics** | What sequence of events remains defensible after accounting for clock drift and missing logs? |
+| **Security engineering** | How can a messaging system minimize the metadata it retains while preserving enough evidence to investigate abuse? |
+| **Detection engineering** | How often does a detection rule flag ordinary activity, and which benign examples explain those false alarms? |
+| **Malware analysis and reverse engineering** | Which behaviors can a responder establish from an executable’s structure, and which require observations in an isolated lab? |
+| **Operating systems and low-level computing** | How do memory protection and process isolation limit the effects of a software fault? |
+| **Critical infrastructure and cyber-physical security** | Can an industrial controller recover safely when a trusted sensor starts returning stale values? |
 
 </details>
 
 <details>
-<summary><strong>AI agents, computing and mathematical verification</strong></summary>
+<summary><strong>Defense, aerospace, space and resilient infrastructure</strong></summary>
 
-| Field | Research question |
+| Discipline | Research question |
 | --- | --- |
-| Multi-agent systems | If several agents use one source, how can a reviewer identify every recommendation that depends on it? |
-| Machine learning | How well do confidence estimates hold up when the input distribution changes? |
-| Scientific computing | When does rounding error become large enough to change a decision? |
-| Computer architecture | How do memory bandwidth and scheduling affect the worst observed response time? |
-| Blockchain and applied cryptography | Can independent implementations agree on the same transaction history and reject the same invalid inputs? |
-| Quantum computing | How much of a measurement discrepancy can device noise explain? |
+| **Defense technology and mission-system assurance** | How can engineers demonstrate that a fault in one subsystem stays contained when several components share resources? |
+| **C4ISR and secure information systems** | Can a recipient trace a report back to its source after different systems have translated and combined it? |
+| **Wearable field systems** | How do battery life, heat and ergonomics affect the reliability of wearable electronics during prolonged use? |
+| **Aerospace and aviation systems** | How should an avionics display communicate the age and reliability of a navigation estimate? |
+| **Space systems and satellite engineering** | How can satellite telemetry help an engineer distinguish an onboard fault from a gap in the communications link? |
+| **Robotics and autonomous systems** | When sensors disagree, how should an autonomous platform indicate uncertainty and return control to a human operator? |
+| **Sensing, optics and field electronics** | How do temperature and stray light affect the calibration of a field instrument? |
+| **National security and critical-system resilience** | Which shared dependencies could cause two apparently independent infrastructure services to fail together? |
 
 </details>
 
 <details>
-<summary><strong>Electronics, semiconductors and sensing</strong></summary>
+<summary><strong>Electronics, semiconductors, embedded systems and AI</strong></summary>
 
-| Field | Research question |
+| Discipline | Research question |
 | --- | --- |
-| FPGA, ASIC and RTL design | How can a verification test show that a measurement and its timestamp remain paired across clock domains? |
-| Firmware and embedded systems | After a restart, can a device distinguish a saved reading from a fresh sample? |
-| RF and digital signal processing | How much delay does a filter add before a short event becomes visible? |
-| Optics and image processing | How do temperature and stray light affect the reliability of an image sensor? |
-| Semiconductor physics and materials | How does thermal drift at the device level affect a calibrated instrument? |
+| **Electrical and electronic engineering** | How much of the variation in a measurement comes from the signal, the analog circuit or the converter? |
+| **FPGA, ASIC, VLSI and RTL engineering** | Which timing and reset assumptions can be checked in RTL simulation, and which require measurements on hardware? |
+| **Semiconductor science and manufacturing** | How do process variation, packaging and temperature affect the reliability of a chip? |
+| **Computer architecture and advanced computing** | When does moving data between memory and a processor cost more energy than performing the calculation? |
+| **Embedded systems and firmware engineering** | Can a device recover to a known working state after a power failure interrupts a firmware update? |
+| **Hardware security and trusted computing** | What can a measured boot record establish about the software that started a device, and where does that evidence end? |
+| **RF, communications and signal processing** | How do sampling, filtering and interference affect what can be inferred from a radio signal or an image? |
+| **Machine learning and high-performance computing** | When a sensor degrades, does an AI model still outperform a simpler baseline, and is its confidence justified? |
+| **AI agents and tool use** | Can an agent detect a plausible but incorrect result and explain why it needs human review? |
 
 </details>
 
 <details>
-<summary><strong>Defense, aerospace and human factors</strong></summary>
+<summary><strong>Bitcoin, blockchain, cryptography and computational methods</strong></summary>
 
-| Field | Research question |
+| Discipline | Research question |
 | --- | --- |
-| Defense systems and C4ISR | Can an analyst trace a fused report back to the original observations after several systems exchange it? |
-| Avionics and satellite telemetry | Can a ground team distinguish an onboard fault from a gap in the communications link? |
-| Robotics and autonomy | When sensors disagree, how much time does an operator have to take control? |
-| Wearable electronics | How do motion, heat and battery constraints affect signal quality and the wearer’s ability to interpret a warning? |
-| Physics and instrumentation | How much uncertainty comes from the instrument, the environment and the model used to interpret the reading? |
+| **Bitcoin and protocol verification** | Do independent Bitcoin implementations reach the same validation decision on a fixed set of local test cases? |
+| **Blockchain and cryptographic engineering** | Can a reviewer reproduce a blockchain state transition from the same inputs and verify the result against published test vectors? |
+| **Quantitative methods and scientific computing** | How do rounding, evaluation order and measurement uncertainty affect the conclusion drawn from a computation? |
+| **Quantum computing and quantum engineering** | How does a quantum circuit compare with a classical baseline when both must meet the same accuracy target? |
+
+</details>
+
+<details>
+<summary><strong>Mathematics, physics, quantum hardware and human–machine systems</strong></summary>
+
+| Discipline | Research question |
+| --- | --- |
+| **Mathematics and theoretical foundations** | Which assumptions does a model rely on, and how sensitive is its conclusion to small changes in the inputs? |
+| **Physics and applied science** | Can a physical model predict the drift of an electronic measurement as temperature changes? |
+| **Quantum hardware and information science** | How do noise and readout errors affect the repeatability of a quantum measurement? |
+| **Materials science and advanced manufacturing** | How do repeated bending and thermal cycles affect conductive materials used in wearable electronics? |
+| **Human augmentation and wearable computing** | Which interface cues help a person recognize an unreliable reading without distracting them from the task? |
+| **Biomedical engineering and biosignal computing** | How can a wearable distinguish motion artifacts from changes in a physiological signal while minimizing the data it retains? |
+| **Scientific instrumentation and metrology** | Can a second laboratory reproduce a measurement using the documented calibration procedure and uncertainty budget? |
+| **Formal verification** | Which safety properties can formal verification establish, and which assumptions still require physical testing? |
 
 </details>
 
@@ -111,8 +127,4 @@ My long-term goal is to work with intelligence analysts, hardware designers and 
 
 ## Responsible research
 
-I limit security testing to systems I own or have explicit permission to assess. I use public or synthetic examples and focus on human oversight in autonomous systems.
-
-[GitLab profile](https://gitlab.com/ravenscroftzero)  
-[Contribution guide](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/CONTRIBUTING.md)  
-[Private security reporting](https://github.com/ravenscroftzero/ravenscroftzero/blob/main/SECURITY.md)
+I limit security testing to systems I own or have permission to assess. I use public or synthetic examples and protect source identities. Please keep sensitive information out of introductory emails. See the [security policy](SECURITY.md) for reporting guidance.
