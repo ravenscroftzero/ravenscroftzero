@@ -2,8 +2,8 @@
 
 ## Status
 
-Ravenscroft Industries is an independent research initiative. This repository
-contains research or product-definition work. This policy does not establish a
+This repository contains Adrian Marshall Ravenscroft’s personal research profile.
+This policy does not establish a
 certification, support contract, bug bounty, or response-time commitment.
 
 ## Reporting
@@ -15,10 +15,8 @@ authorized private route before sending sensitive details. The profile is not
 itself a confidential channel. Authorized members of a private repository may
 use an internal issue with redacted details appropriate for all repository members.
 
-The maintainer has proposed `security@ravenscroft.industries`. Mail delivery and
-the private intake process have not yet been verified; it is not represented here
-as an operational reporting channel. Do not send sensitive material until a
-private route is confirmed. Never place credentials, customer records, exploit
+The public contact address is for general inquiries and requests for a private
+reporting channel. Do not send sensitive material until a private route is confirmed. Never place credentials, customer records, exploit
 material, or restricted technical data in public issues or attachments.
 
 Report affected revisions, observed behavior, impact, and a minimal authorized
