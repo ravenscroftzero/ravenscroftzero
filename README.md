@@ -1,140 +1,120 @@
-# Adrian Marshall Ravenscroft
-
-<img src="profile/observatory.jpg" alt="Radio telescope on a mountain ridge at dusk" width="960">
+<h1 align="center">
+  <img src="profile/ravenscroft.jpg" alt="Adrian Marshall Ravenscroft — Independent Technology Researcher" width="960">
+</h1>
 
 <p align="center">
-<a href="https://github.com/ravenscroftzero"><img src="profile/github.svg" alt="GitHub" width="112" height="38"></a> &nbsp; <a href="https://gitlab.com/ravenscroftzero"><img src="profile/gitlab.svg" alt="GitLab" width="112" height="38"></a> &nbsp; <a href="mailto:adrianmarshallravenscroft@gmail.com"><img src="profile/email.svg" alt="Email" width="102" height="38"></a>
+  <strong>Cyber Threat Intelligence &nbsp;·&nbsp; Digital Forensics &nbsp;·&nbsp; Systems Engineering</strong><br>
+  Artificial Intelligence &nbsp;·&nbsp; Semiconductor Technology &nbsp;·&nbsp; Aerospace and Defense
 </p>
 
-Adrian Marshall Ravenscroft is an independent researcher in **cyber threat intelligence, digital forensics and systems engineering**. He reconstructs security incidents and studies how people and automated systems act on incomplete evidence.
+<p align="center">
+  <a href="https://github.com/ravenscroftzero"><img src="profile/github.svg" alt="GitHub" width="112" height="38"></a>
+  &nbsp; <a href="https://gitlab.com/ravenscroftzero"><img src="profile/gitlab.svg" alt="GitLab" width="112" height="38"></a>
+  &nbsp; <a href="mailto:adrianmarshallravenscroft@gmail.com"><img src="profile/email.svg" alt="Email" width="102" height="38"></a>
+</p>
 
-Three intelligence reports can trace back to a single observation. Two instruments in a cockpit can share one faulty sensor. A central question in his research is how to detect that dependence while there is still time to change a decision.
+Adrian Marshall Ravenscroft traces the origins of threat reports, reconstructs security incidents and works with system owners to contain unauthorized access. His assessments identify what the evidence establishes, which decisions depend on it and what remains unresolved.
 
-## Incident reconstruction
+He evaluates how AI agents use evidence, revise decisions and transfer control to a human operator. His hardware research covers the measurement chain from semiconductor sensors and signal processing to flight instruments and operator displays.
 
-**14:06** An administrator disables an account.  
-**14:11** A monitoring console reports a successful request under the same identity.
+<p align="center">
+  <a href="#intelligence-analysis">Intelligence</a> &nbsp;·&nbsp; <a href="#digital-forensics-and-incident-response">Incident Response</a> &nbsp;·&nbsp; <a href="#security-engineering">Security Engineering</a> &nbsp;·&nbsp; <a href="#artificial-intelligence-and-autonomous-agents">AI Systems</a><br>
+  <a href="#electronics-and-computing-architectures">Electronics</a> &nbsp;·&nbsp; <a href="#defense-and-aerospace">Defense and Aerospace</a> &nbsp;·&nbsp; <a href="#human-systems-and-instrumentation">Human Systems</a> &nbsp;·&nbsp; <a href="#scientific-and-distributed-computing">Scientific Computing</a>
+</p>
 
-In this example, five minutes separate the intervention from the alert. The decisive timestamp belongs to the application that accepted the request.
+## Intelligence analysis
 
-Ravenscroft compares the application record with the identity provider’s log and checks for clock drift. A request accepted at 14:04 points to a delay in reporting. For a request accepted at 14:09, the next step is to establish which session the application honored and when the restriction reached that service.
+| Discipline | Investigative work |
+| --- | --- |
+| **Strategic intelligence** | Defines the decision an assessment must support, identifies gaps in available reporting and sets priorities for further collection. |
+| **Cyber threat intelligence** | Connects reports of exposed data and compromised services to the systems, identities and organizations potentially affected. |
+| **Open-source research** | Reconstructs publication histories from public records, archived material and independent reporting. Tracks corrections back to the assessments they affect. |
+| **Source provenance** | Traces claims through intermediaries, closed forums and pseudonymous accounts. Identifies shared origins behind apparently independent reports. |
+| **Attribution** | Examines the history of an alias, control of an account and responsibility for an incident separately. Records competing explanations and the evidence supporting each. |
+| **Exposure assessment** | Compares the age and structure of disclosed material with records the owner can verify. Establishes the earliest supported date of exposure and the limits of that estimate. |
+| **Protective intelligence** | Prepares targeted notifications for affected parties, withholds identifying source details and specifies which findings warrant an updated warning. |
 
-The reconstruction identifies the last confirmed activity, the scope of the intervention and the point at which the available evidence runs out.
+## Digital forensics and incident response
 
-## Investigative practice
+| Discipline | Scope of work |
+| --- | --- |
+| **Evidence preservation** | Documents collection authority, timestamps, integrity checks and handling history. Maintains a record of every transformation applied to working copies. |
+| **Incident reconstruction** | Correlates endpoint, network, identity and application records. Accounts for clock drift, delayed ingestion and gaps in coverage when ordering events. |
+| **Memory and host forensics** | Examines process relationships, memory artifacts, file metadata and system events to establish which activity a host can independently confirm. |
+| **Containment** | Works with the system owner to restrict affected accounts, revoke active sessions and coordinate credential replacement within the authorized scope. |
+| **Provider coordination** | Prepares redacted abuse reports and follows removal requests with service providers. Tracks publication status separately from access to the affected system. |
+| **Recovery verification** | Checks that revoked sessions no longer grant access, legitimate users can resume work and dependent services enforce the revised permissions. Documents the observation period and residual exposure. |
 
-<details>
-<summary><strong>Threat intelligence and source assessment</strong></summary>
+## Security engineering
 
-**Origin of a claim.** A report may pass through a broker, a closed forum and several public channels under different names. Ravenscroft traces the earliest version available for review and compares publication dates, edits and details that survived republication. An unusual omission repeated across several accounts can reveal a common source.
+| Discipline | Engineering work |
+| --- | --- |
+| **System architecture** | Maps trust boundaries, privilege changes and shared dependencies across operating systems, applications and network services. |
+| **Detection engineering** | Measures the interval between an event and its appearance in an analyst’s queue. Tests rule changes against controlled activity and routine workloads. |
+| **Malware analysis** | Examines executable structure and configuration, then compares static findings with process, file and network behavior observed in isolation. |
+| **Reverse engineering** | Reconstructs data formats, program state and component interfaces from binaries, memory observations and execution traces in authorized environments. |
+| **Application and API security** | Reviews identity propagation, authorization decisions and data handling across service boundaries. Checks how permission changes reach downstream services. |
+| **Critical infrastructure** | Studies common dependencies in industrial control, communications and power systems, with particular attention to fault isolation and recovery order. |
 
-**Identity and continuity.** An established alias can change hands. A new account can inherit the language and reputation of an earlier one. The assessment distinguishes continuity of the account, control of the material and responsibility for the underlying event. Each conclusion carries its own degree of confidence.
+## Artificial intelligence and autonomous agents
 
-**Exposure assessment.** The age of a sample, the date of its first appearance and the last verified access to the affected system answer different questions. The owner can often confirm a record format or a retired field without disclosing personal records. That comparison helps distinguish a recycled collection from evidence of a recent exposure.
+| Research area | Evaluation and design |
+| --- | --- |
+| **Agent architecture** | Studies how planning, retrieval, memory and tool use influence a decision. Traces the evidence available to the agent at each step. |
+| **Multi-agent systems** | Maps shared sources across agents and measures how duplicated observations influence collective confidence and task allocation. |
+| **Retrieval and memory** | Evaluates whether corrections reach cached results, summaries and later recommendations. Measures how long withdrawn material continues to affect an answer. |
+| **Machine learning** | Compares model performance with statistical baselines across operating conditions. Examines calibration, drift and errors concentrated in rare but consequential cases. |
+| **Tool reliability** | Evaluates data freshness, incomplete responses and conflicting outputs. Records when the agent seeks confirmation, retries a task or returns control to an operator. |
+| **Human oversight** | Separates task accuracy from evidence quality and the decision to escalate. Studies the time and information a reviewer needs to reverse a proposed action. |
 
-**Warning and disclosure.** When the potential impact warrants early notice, Ravenscroft can alert the affected party with enough detail to check the claim. The notice identifies what remains uncertain and when the assessment should be revisited. Wider circulation excludes identifying source details.
+## Electronics and computing architectures
 
-</details>
+| Research area | Technical focus |
+| --- | --- |
+| **Semiconductors** | Device physics, CMOS process variation, packaging, thermal stress and their effects on circuit reliability and measurement stability. |
+| **Digital hardware** | FPGA and ASIC design, RTL verification, clock domain crossings, reset behavior and timing closure. Particular attention to data integrity during interrupted transfers. |
+| **Computer architecture** | Processor and memory hierarchies, heterogeneous computing, hardware acceleration and the effects of memory contention on latency under load. |
+| **Embedded systems** | Real-time scheduling, device interfaces, interrupt handling and resource budgets for firmware, microcontrollers and embedded Linux. |
+| **Trusted computing** | Secure boot, firmware integrity, hardware roots of trust and the evidence available after an interrupted update or recovery. |
+| **Analog electronics** | Sensor interfaces, amplification, conversion and calibration. Separation of input noise, thermal drift and sampling error across the measurement chain. |
+| **Radio and signal processing** | RF systems, digital filtering, spectral analysis and image processing, with emphasis on timing accuracy and the preservation of short events. |
 
-<details>
-<summary><strong>Digital forensics, incident response and recovery</strong></summary>
+## Defense and aerospace
 
-**Evidence handling.** The working record preserves where each item came from, when it was obtained, who handled it and which transformations preceded analysis. Original material remains separate from the copies used to align timestamps and compare events.
+| Research area | Systems research |
+| --- | --- |
+| **Mission systems** | Requirements traceability, subsystem isolation, independent safeguards and verification of behavior under degraded operating conditions. |
+| **C4ISR** | Source identity, observation time and uncertainty in shared operational information. Study of how reporting paths affect the reliability of a fused assessment. |
+| **Avionics** | Flight computers, sensor redundancy, navigation integrity and the propagation of timing errors between instruments and cockpit displays. |
+| **Space systems** | Onboard computing, satellite communications, telemetry integrity, radiation effects and fault recovery across spacecraft and ground systems. |
+| **Robotics and autonomy** | Sensor fusion, navigation confidence, control handover and hardware-in-the-loop evaluation of autonomous platforms. |
+| **Field electronics** | Optical and infrared sensing, ruggedized devices, power management and the effects of temperature, vibration and communications loss on instrument performance. |
 
-**Scope and intervention.** Ravenscroft correlates endpoint activity, network events and identity records to identify affected accounts and services. Within an agreed scope, he can restrict an account, revoke sessions and coordinate credential replacement with the system owner. The record includes the effective time of each change and any interruption to legitimate users.
+## Human systems and instrumentation
 
-**External exposure.** Where a service provider controls an exposed file or an impersonation page, the response can include a redacted abuse report and follow-up on removal. The provider’s response establishes what happened to the publication. The affected organization’s records establish whether unauthorized activity continued.
+| Research area | Measurement and human performance |
+| --- | --- |
+| **Human factors** | Operator workload, warning design, decision latency and the visibility of stale information on time-critical displays. |
+| **Wearable systems** | Integration of sensors, field communications and computing into equipment worn during sustained physical activity. Emphasis on fit, thermal load and power consumption. |
+| **Biomedical signals** | Non-invasive measurement, signal quality and the separation of motion artifacts from physiological change. Privacy and data minimization in wearable sensing. |
+| **Materials science** | Conductive textiles, flexible electronics, optical materials and the effects of heat, repeated bending and mechanical stress on sensor performance. |
+| **Metrology** | Calibration chains, reference instruments, repeatability and uncertainty budgets for measurements collected across devices and environments. |
 
-**Recovery.** Verification covers the previously active session, normal access for legitimate users and subsequent activity on dependent services. Gaps in coverage remain explicit, including the earliest time at which a recurrence could have been observed.
+## Scientific and distributed computing
 
-</details>
-
-<details>
-<summary><strong>Security engineering and software behavior</strong></summary>
-
-**Detection engineering.** A controlled exercise provides a known sequence of events. Comparing it with what reached the analyst separates collection gaps, processing delays and decisions made by a detection rule. Repeating the exercise alongside ordinary workloads tests the correction and its cost in false alarms.
-
-**Reverse engineering and malware analysis.** File structure, imported functions and embedded configuration suggest possible behavior. Observations in an isolated environment establish which processes started, which resources changed and which conditions were present during the run.
-
-**Operating systems and service boundaries.** Process isolation, memory protection and delegated privileges shape how far a fault can propagate. The analysis follows an operation across service boundaries and records where a change in authority should take effect.
-
-</details>
-
-## Engineering research
-
-Ravenscroft’s longer-term research follows a correction from its source to the last decision it affects. The aim is to measure how long a withdrawn report, a stale sensor reading or a numerical error can continue to influence a system.
-
-<details>
-<summary><strong>Artificial intelligence, machine learning and autonomous agents</strong></summary>
-
-**Evidence across agents.** One agent retrieves a document, a second summarizes it and a third cites both versions. An evaluation can withdraw the original document and follow its influence through cached results, summaries and later recommendations. The most revealing output is the first decision that should have changed but remained in force.
-
-**Model evaluation.** Research interests include calibration, performance under changing input conditions and comparisons with simpler statistical baselines. An aggregate score can conceal a recurring error in a small set of consequential cases. Examining those cases separately helps establish when a model should defer to an analyst.
-
-**Tool use and human review.** A tool can return a valid result for the wrong time period. Testing follows whether the agent notices the mismatch, explains its effect and pauses before an irreversible action. For a human reviewer, the key measures are the information available at handover and the time left to intervene.
-
-**Formal verification.** A useful property for an autonomous system is that an expired observation cannot authorize a new action. The research question extends to how the implementation represents time, resets a clock and handles a missing timestamp.
-
-</details>
-
-<details>
-<summary><strong>Microelectronics, computer architecture and embedded systems</strong></summary>
-
-**Measurement chains.** A signal passes through a sensor, an analog front end, a converter and digital filters before it reaches a display. Calibration, sampling error, amplifier drift and processing delay each affect what the displayed value means.
-
-**Digital design.** Research on RTL, FPGA and ASIC architectures examines how samples stay associated with their timestamps across clock domains, resets and interrupted transfers. At the processor level, memory contention and scheduling affect the delay between acquisition and use.
-
-**Firmware and hardware security.** An interrupted update can leave software, configuration and stored state at different revisions. Recovery analysis examines which version starts, which settings survive and what evidence remains available to an operator.
-
-**Semiconductors and materials.** Device variation, packaging, heat and mechanical stress can alter a measurement over the life of an instrument. Repeat measurements under controlled conditions help separate material changes from calibration error.
-
-**Radio frequency and imaging.** A short pulse may span only a few samples. Comparing the original signal with a filtered trace or a compressed image sequence reveals how much timing information survives processing.
-
-</details>
-
-<details>
-<summary><strong>Aerospace, defense systems and human performance</strong></summary>
-
-**Avionics and space systems.** A ground station can receive a fresh transmission containing an old measurement. Comparing acquisition time, transmission time and display time helps distinguish a sensor fault from a communications delay.
-
-**Command and decision support.** In C4ISR systems, a single observation may arrive through several reporting paths. Research focuses on retaining source identity, uncertainty and age as reports are combined into a common operational picture.
-
-**Robotics and autonomy.** A handover can arrive too late even when a system correctly detects conflicting sensor inputs. Evaluation follows the interval between the first discrepancy, the warning and the point at which an operator can take effective control.
-
-**Wearable systems and biosignals.** Motion, contact pressure and temperature can change a signal during physical activity. A useful warning tells the wearer when a reading has become unreliable while limiting the personal information kept on the device.
-
-**Critical infrastructure.** Two redundant services may depend on the same clock, power supply or communications link. Mapping those dependencies makes it possible to test whether a backup remains available under the conditions that disabled the primary service.
-
-</details>
-
-<details>
-<summary><strong>Scientific computing, mathematics and physical measurement</strong></summary>
-
-**Numerical methods.** Equivalent mathematical expressions can behave differently at finite precision. Comparing independent calculations against a higher-precision reference helps locate where rounding, cancellation or evaluation order begins to affect a conclusion.
-
-**Statistics and experimental physics.** A measurement carries uncertainty from the instrument, the environment and the model used to interpret it. Sensitivity analysis identifies which assumptions can change the result and which additional measurement would be most informative.
-
-**Distributed systems and applied cryptography.** Research covers interoperability, transaction validation and agreement on state across independent implementations of blockchain protocols. Published test cases provide a common basis for comparing results.
-
-**Quantum computing and instrumentation.** Repeated runs under varying noise conditions provide a way to study how device behavior, preparation and readout affect the interpretation of a computational result.
-
-</details>
-
-<details>
-<summary><strong>Selected technical references</strong></summary>
-
-- [Source evaluation and information reliability](https://www.first.org/global/sigs/cti/curriculum/source-evaluation) · FIRST
-- [Common Analytical Standards](https://www.gov.uk/government/publications/phia-common-analytical-standards/phia-common-analytical-standards) · UK PHIA
-- [Incident Response Recommendations](https://csrc.nist.gov/pubs/sp/800/61/r3/final) · NIST SP 800-61 Rev. 3
-- [CSIRT Services Framework](https://www.first.org/standards/frameworks/csirts/csirt_services_framework_v2-1) · FIRST
-- [Engineering Trustworthy Secure Systems](https://csrc.nist.gov/pubs/sp/800/160/v1/r1/final) · NIST SP 800-160 Vol. 1 Rev. 1
-- [Systems Engineering Handbook](https://www.nasa.gov/reference/systems-engineering-handbook/) · NASA
-
-</details>
+| Research area | Methods and applications |
+| --- | --- |
+| **Mathematics and statistics** | Linear algebra, probability, optimization, differential equations and sensitivity analysis for computational models and inverse problems. |
+| **Numerical analysis** | Floating-point accuracy, cancellation, rounding and error propagation. Comparison of independent implementations with higher-precision reference calculations. |
+| **Computational physics** | Modeling of thermal, electromagnetic and optical behavior. Comparison of simulation results with measured data and experimental uncertainty. |
+| **High-performance computing** | Parallel processing, memory bandwidth, workload partitioning and the trade-off between numerical accuracy, execution time and energy consumption. |
+| **Formal verification** | Specification of safety properties, state transitions and timing constraints. Identification of assumptions that require physical measurement or integration testing. |
+| **Blockchain and applied cryptography** | Distributed consensus, transaction validation, ledger consistency and interoperability testing with published protocol vectors and established cryptographic libraries. |
+| **Quantum computing** | Quantum circuit simulation, device noise, control and readout, error correction and resource estimates for comparisons with classical computing. |
 
 ## Contact
 
-Technical correspondence, feedback and support  
+Technical correspondence, feedback and support<br>
 [adrianmarshallravenscroft@gmail.com](mailto:adrianmarshallravenscroft@gmail.com)
 
 For sensitive reports, follow the [security policy](SECURITY.md). Please keep credentials, private records and source identities out of email.
