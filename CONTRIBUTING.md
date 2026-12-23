@@ -1,9 +1,8 @@
 # Contribution workflow
 
-Ravenscroft Industries is an independent research initiative with incorporation
-planned for 2027. Describe demonstrated results separately from proposed work.
-Do not claim a legal entity, location, customer, partnership, certification, or
-performance result without an appropriate source.
+This repository contains Adrian Marshall Ravenscroft’s personal research profile.
+Distinguish demonstrated results from proposed work. Cite the evidence for
+claims about performance, credentials or affiliations.
 
 ## A bounded change
 
@@ -46,8 +45,8 @@ current tree, history, artifacts, rights, and intended audience. Visibility
 changes do not revoke prior grants or retrieve existing copies. Restricted
 technical data needs a suitable classification and hosting decision before upload.
 
-Preserve existing third-party notices. Contributing does not itself transfer
-copyright to a future company. Review contributor authority and applicable terms
+Preserve existing third-party notices. Contributing alone does not transfer
+copyright. Review contributor authority and applicable terms
 before accepting external material or assigning rights.
 
 ## Local checks
